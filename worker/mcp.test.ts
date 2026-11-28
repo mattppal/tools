@@ -11,6 +11,7 @@ const CALLERS: { caller: Caller; headers: Record<string, string> }[] = [
 	{ caller: LOCAL, headers: { authorization: `Bearer ${env.BOT_TOKEN_NUTRITION}` } },
 	{ caller: LOCAL, headers: { authorization: `Bearer ${env.BOT_TOKEN_COACH}` } },
 	{ caller: { kind: "bot", bot: "gtd" }, headers: {} },
+	{ caller: { kind: "bot", bot: "espresso" }, headers: {} },
 ];
 
 type Schema = { type?: string; additionalProperties?: unknown; properties?: Record<string, Schema>; items?: Schema; anyOf?: Schema[]; oneOf?: Schema[]; allOf?: Schema[] };
