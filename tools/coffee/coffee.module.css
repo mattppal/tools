@@ -1,0 +1,169 @@
+.page {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+	max-width: 720px;
+	padding-top: var(--space-3);
+	padding-bottom: var(--space-7);
+}
+
+.loading {
+	height: 160px;
+}
+
+.empty {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-3);
+	margin: 0;
+	color: var(--text-3);
+}
+
+.day {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+}
+
+.dayTitle {
+	margin: 0;
+	padding: 0 var(--space-2);
+	font-size: var(--text-xs);
+	line-height: var(--leading-xs);
+	font-weight: var(--weight-ui);
+	color: var(--text-3);
+	font-variant-numeric: tabular-nums;
+}
+
+.list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.brewRow {
+	display: flex;
+	align-items: center;
+	gap: var(--space-3);
+	width: 100%;
+	min-height: var(--hit);
+	padding: var(--space-3) var(--space-2);
+	border: 0;
+	border-radius: var(--radius-md);
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	text-align: left;
+	cursor: pointer;
+	transition: background-color var(--duration-hover) ease;
+}
+
+.brewRow[aria-pressed="true"] {
+	background: var(--chrome-selected);
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.brewRow:hover,
+	.beanRow:hover {
+		background: var(--hover-bg);
+	}
+}
+
+.beanRow {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: var(--space-3) var(--space-2);
+	border-radius: var(--radius-md);
+	transition: background-color var(--duration-hover) ease;
+}
+
+.rowMain {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+
+.rowTitle {
+	font-weight: var(--weight-ui);
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.meta {
+	font-size: var(--text-xs);
+	line-height: var(--leading-xs);
+	color: var(--text-3);
+	font-variant-numeric: tabular-nums;
+}
+
+.recipe {
+	font-size: var(--text-sm);
+	line-height: var(--leading-sm);
+	color: var(--text-2);
+	font-variant-numeric: tabular-nums;
+	text-align: right;
+	white-space: nowrap;
+}
+
+.lastSettings {
+	font-size: var(--text-sm);
+	line-height: var(--leading-sm);
+	color: var(--text-2);
+	font-variant-numeric: tabular-nums;
+	text-wrap: pretty;
+}
+
+.details {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+}
+
+.facts {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	margin: 0;
+}
+
+.fact {
+	display: grid;
+	grid-template-columns: 112px minmax(0, 1fr);
+	gap: var(--space-3);
+	font-size: var(--text-sm);
+	line-height: var(--leading-sm);
+}
+
+.fact dt {
+	color: var(--text-3);
+}
+
+.fact dd {
+	margin: 0;
+	font-variant-numeric: tabular-nums;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.photo img {
+	display: block;
+	width: 100%;
+	border-radius: var(--radius-md);
+}
+
+@media (max-width: 480px) {
+	.brewRow {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 2px;
+	}
+
+	.recipe {
+		text-align: left;
+	}
+}

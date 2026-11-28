@@ -79,7 +79,7 @@ test("the production allowlist is exactly the registry's Access clients", () => 
 		"9ae32c65cfb73a1cf83b0196b682ba65.access": "apple-health",
 		"acfc8c269c4412bc69e52f3f59d9d965.access": "gtd",
 	});
-	expect(Object.values(BOTS).map((bot) => bot.serviceToken)).toEqual(["nutrition-bot", "coach-bot", "tools-coordinator", "tools-agent-verify", "apple-health-export", "gtd-bot"]);
+	expect(Object.values(BOTS).map((bot) => bot.serviceToken)).toEqual(["nutrition-bot", "coach-bot", "tools-coordinator", "tools-agent-verify", "apple-health-export", "gtd-bot", "espresso-coach-bot"]);
 });
 
 test("refuses a valid Access token for an identity off the allowlist", async () => {
@@ -177,9 +177,11 @@ const APP_ROUTES = [
 	["x-posts", "GET /x/connect"],
 	["x-posts", "POST /mentions/reply"],
 	["x-posts", "POST /mentions/dismiss"],
+	["coffee", "GET /overview"],
+	["coffee", "POST /mcp"],
 ] as const;
 
-const SMOKE_READS = APP_ROUTES.filter(([tool, route]) => tool !== "liaison" && tool !== "x-posts" && route.startsWith("GET ") && route !== "GET /withings/connect").map(([tool, route]) => `${tool} ${route}`);
+const SMOKE_READS = APP_ROUTES.filter(([tool, route]) => tool !== "liaison" && tool !== "x-posts" && tool !== "coffee" && route.startsWith("GET ") && route !== "GET /withings/connect").map(([tool, route]) => `${tool} ${route}`);
 
 const REACHABLE: Record<string, readonly string[]> = {
 	nutrition: [...APP_ROUTES.filter(([tool, route]) => tool === "nutrition" && (route.startsWith("GET ") || route === "POST /mcp")).map(([tool, route]) => `${tool} ${route}`), "activity GET /days", "activity GET /weights", "activity GET /health", "activity GET /sleep"],
@@ -188,6 +190,7 @@ const REACHABLE: Record<string, readonly string[]> = {
 	smoke: [...SMOKE_READS, "nutrition POST /mcp"],
 	"apple-health": ["activity POST /apple-health"],
 	gtd: [],
+	espresso: ["coffee POST /mcp"],
 };
 
 test("a bot identity reaches only its scopes, on app routes as well as bot routes", () => {

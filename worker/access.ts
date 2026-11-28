@@ -51,6 +51,12 @@ export const BOTS = {
 		bearer: null,
 		tools: { goals: "all" },
 	},
+	espresso: {
+		serviceToken: "espresso-coach-bot",
+		clientId: null,
+		bearer: null,
+		tools: { coffee: ["POST /mcp"] },
+	},
 } as const satisfies Record<string, Bot>;
 
 export type BotName = keyof typeof BOTS;
