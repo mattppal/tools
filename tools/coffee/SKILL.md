@@ -46,6 +46,8 @@ Rules:
 - `client_key` makes a retry safe. A retry compares only the fields it sends, after trimming and with taste as a set, against the stored brew, never the server's defaults such as now or the machine. When they match it returns the stored brew with `created: false`; a field that differs is refused with `client_key <k> already used with different <fields>`. The key of a deleted brew is refused, so a retry never brings it back.
 - `created_by` is the calling bot, never an argument.
 - Every refusal is `isError` with a reason: a schema miss is `MCP error -32602`, and a database constraint is `The database refused the write: <reason>`. Neither is a 500.
+- `The database refused the write: <reason>` passes Postgres's own message through to the bot, as is. Only the MCP does this. The page reads through `GET /overview`, and an error there is the Worker's plain 500 `Internal error`, so the UI never shows a raw database message.
+- After `update_brew` changes a brew, retrying its original `log_brew` with the same `client_key` is refused as `already used with different <fields>`. That is correct: the brew was logged and then changed. Treat that refusal as done, not as a reason to retry.
 - Espresso only: `yield_g`, `machine`, `grind_amount_deg`, `inner_burr`, `basket`. Pour over only: `water_g`, `brewer`, `grinder`, `bloom_g`, `bloom_s`, `pour_schedule`. Sending one on the other method is rejected, for example `water_g is not used on espresso brews`.
 - `machine` defaults to Breville Barista Express on a new espresso brew.
 - `ratio` is computed: yield or water over dose, two decimals.

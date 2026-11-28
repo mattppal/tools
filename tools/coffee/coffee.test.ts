@@ -209,6 +209,21 @@ test("list_brews filters by bean and dates, the same bean filters as get_last_se
 	expect((anyBean.last?.brewedOn ?? "") >= "2026-11-27").toBe(true);
 });
 
+test("a retry of the original log_brew after update_brew is refused as different", async () => {
+	const original = { client_key: "changed-1", method: "espresso", brewed_at: "2026-11-20", dose_g: 18, rating: 3 };
+	const { brew } = await ok<{ brew: Brew }>("log_brew", original);
+	await ok("update_brew", { id: brew.id, rating: 4 });
+	expect(await rejected("log_brew", original)).toBe("client_key changed-1 already used with different rating");
+});
+
+test("only the MCP turns a database refusal into a message; the page route throws to the Worker's plain 500", async () => {
+	const failing: WithDb = () => Promise.reject(Object.assign(new Error('duplicate key value violates unique constraint "beans_natural_key"'), { code: "23505" }));
+	const page = api(new Request("https://tools.test/api/tools/coffee/overview"), { env: {} as Env, ctx: { waitUntil() {} } as never, path: "/overview", db: failing, caller: MATT });
+	expect(page).rejects.toThrow("beans_natural_key");
+	const sources = await Promise.all(["api.ts", "ui.tsx", "brews.tsx", "beans.tsx", "index.tsx"].map((name) => readFile(join(import.meta.dirname, name), "utf-8")));
+	expect(sources.filter((source) => source.includes("refusal"))).toEqual([]);
+});
+
 test("Matt reads the overview, a bot gets 403 there, and beans carry their last settings", async () => {
 	expect((await send("/overview", { method: "GET" })).status).toBe(403);
 	const response = await send("/overview", { method: "GET", caller: MATT });
