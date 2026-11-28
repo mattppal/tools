@@ -60,7 +60,7 @@ Rules:
 
 Inputs are snake_case and strict: an argument name a tool doesn't list, at any depth, fails the call with `MCP error -32602` and `Unrecognized key`. Outputs are camelCase.
 
-Espresso coach authenticates with its own Access service token alone, `espresso-coach-bot`, sent as `CF-Access-Client-Id` and `CF-Access-Client-Secret` with an explicit `User-Agent`. There is no bearer. The `espresso` entry in `BOTS` scopes it to `coffee` `POST /mcp`. Its `clientId` is null until Matt approves the token, so until then no Access identity maps to it and the endpoint answers 403 to everyone but Matt. Once approved: create the token and a Service Auth policy of the same name (`skills/tools-deploy/SKILL.md`, "Bot credentials"), store the pair in the 1Password item `tools-espresso-coach-bot`, and set the client ID in `BOTS`.
+Espresso coach authenticates with its own Access service token alone, `espresso-coach-bot`, sent as `CF-Access-Client-Id` and `CF-Access-Client-Secret` with an explicit `User-Agent`. There is no bearer. The `espresso` entry in `BOTS` scopes it to `coffee` `POST /mcp`. The token has a Service Auth policy of the same name (`skills/tools-deploy/SKILL.md`, "Bot credentials"), and the pair is in the 1Password item `tools-espresso-coach-bot` as `TOOLS_COFFEE_CLIENT_ID` and `TOOLS_COFFEE_CLIENT_SECRET`.
 
 ### Requests
 
