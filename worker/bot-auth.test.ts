@@ -84,8 +84,8 @@ test("smoke and gtd have no bearer, and gtd reaches only goals", () => {
 	expect(BOTS.gtd).toEqual({ serviceToken: "gtd-bot", clientId: "acfc8c269c4412bc69e52f3f59d9d965.access", bearer: null, tools: { goals: "all" } });
 });
 
-test("espresso coach has no bearer and no Access client yet, and reaches only the coffee MCP", () => {
-	expect(BOTS.espresso).toEqual({ serviceToken: "espresso-coach-bot", clientId: null, bearer: null, tools: { coffee: ["POST /mcp"] } });
+test("espresso coach has no bearer, and reaches only the coffee MCP", () => {
+	expect(BOTS.espresso).toEqual({ serviceToken: "espresso-coach-bot", clientId: "654d9b759fba7d234db49bb5bb115604.access", bearer: null, tools: { coffee: ["POST /mcp"] } });
 });
 
 test("logs which credential let the bot in, by name only", async () => {

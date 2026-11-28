@@ -53,7 +53,7 @@ export const BOTS = {
 	},
 	espresso: {
 		serviceToken: "espresso-coach-bot",
-		clientId: null,
+		clientId: "654d9b759fba7d234db49bb5bb115604.access",
 		bearer: null,
 		tools: { coffee: ["POST /mcp"] },
 	},
