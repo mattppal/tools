@@ -88,6 +88,17 @@ test("Eight Sleep stays when it started late but the watch slept less than an ho
 	expect(picked([segment(WATCH, "core", "2026-11-25T07:00:00Z", "2026-11-25T13:00:00Z"), segment("Eight Sleep", "core", "2026-11-25T09:00:00Z", "2026-11-25T14:30:00Z")])[0]?.source).toBe("Eight Sleep");
 });
 
+test("the watch replaces a partial Eight Sleep night under the name Apple Health gives it, with a no-break space", () => {
+	const watch = "Matt’s Apple\u00a0Watch";
+	expect(
+		picked([
+			segment(watch, "core", "2026-11-28T06:53:38Z", "2026-11-28T14:50:07Z"),
+			segment("Eight Sleep", "in_bed", "2026-11-28T09:02:00Z", "2026-11-28T15:04:30Z"),
+			segment("Eight Sleep", "core", "2026-11-28T09:02:00Z", "2026-11-28T13:50:00Z"),
+		]),
+	).toEqual([{ date: "2026-11-28", source: watch, asleepS: 28_589, alsoFrom: ["Eight Sleep"] }]);
+});
+
 test("only the watch can replace a partial Eight Sleep night, not another sleep app", () => {
 	expect(picked([segment("AutoSleep", "asleep", "2026-11-25T06:00:00Z", "2026-11-25T15:00:00Z"), segment("Eight Sleep", "core", "2026-11-25T09:00:00Z", "2026-11-25T13:00:00Z")])[0]?.source).toBe("Eight Sleep");
 });
