@@ -52,7 +52,34 @@ test("a partial Eight Sleep night that ends hours before the watch woke also giv
 	expect(picked([segment(WATCH, "core", "2026-11-25T07:00:00Z", "2026-11-25T15:00:00Z"), segment("Eight Sleep", "core", "2026-11-25T07:10:00Z", "2026-11-25T12:00:00Z")])[0]?.source).toBe(WATCH);
 });
 
-test("an Eight Sleep night that covered the whole night stays, however little of it was asleep", () => {
+test("an Eight Sleep night whose scored sleep covered the whole night stays, however little of it was asleep", () => {
+	expect(
+		picked([
+			segment(WATCH, "core", "2026-11-23T05:30:00Z", "2026-11-23T13:00:00Z"),
+			segment("Eight Sleep", "in_bed", "2026-11-23T05:24:00Z", "2026-11-23T13:11:30Z"),
+			segment("Eight Sleep", "core", "2026-11-23T05:24:00Z", "2026-11-23T05:50:00Z"),
+			segment("Eight Sleep", "awake", "2026-11-23T05:50:00Z", "2026-11-23T12:10:00Z"),
+			segment("Eight Sleep", "core", "2026-11-23T12:10:00Z", "2026-11-23T13:11:30Z"),
+		])[0],
+	).toMatchObject({ source: "Eight Sleep", alsoFrom: [WATCH] });
+});
+
+test("in-bed time before Eight Sleep's first scored sleep counts as missed, so the Nov 26 watch night wins", () => {
+	const watch = "Matt’s Apple\u00a0Watch";
+	expect(
+		picked([
+			segment(watch, "core", "2026-11-26T05:00:16Z", "2026-11-26T11:54:44Z"),
+			segment(watch, "awake", "2026-11-26T11:54:44Z", "2026-11-26T13:23:20Z"),
+			segment(watch, "core", "2026-11-26T13:23:20Z", "2026-11-26T14:49:57Z"),
+			segment("Eight Sleep", "in_bed", "2026-11-26T04:51:00Z", "2026-11-26T15:01:30Z"),
+			segment("Eight Sleep", "core", "2026-11-26T07:37:00Z", "2026-11-26T12:02:30Z"),
+			segment("Eight Sleep", "awake", "2026-11-26T12:02:30Z", "2026-11-26T12:48:30Z"),
+			segment("Eight Sleep", "core", "2026-11-26T12:48:30Z", "2026-11-26T14:59:00Z"),
+		]),
+	).toEqual([{ date: "2026-11-26", source: watch, asleepS: 30_065, alsoFrom: ["Eight Sleep"] }]);
+});
+
+test("Eight Sleep awake until near the end gives way to a watch that slept the whole night", () => {
 	expect(
 		picked([
 			segment(WATCH, "core", "2026-11-23T05:30:00Z", "2026-11-23T13:00:00Z"),
@@ -60,7 +87,7 @@ test("an Eight Sleep night that covered the whole night stays, however little of
 			segment("Eight Sleep", "awake", "2026-11-23T05:24:00Z", "2026-11-23T12:10:00Z"),
 			segment("Eight Sleep", "core", "2026-11-23T12:10:00Z", "2026-11-23T13:11:30Z"),
 		])[0],
-	).toMatchObject({ source: "Eight Sleep", alsoFrom: [WATCH] });
+	).toMatchObject({ source: WATCH, alsoFrom: ["Eight Sleep"] });
 });
 
 test("the boundaries are inclusive: exactly 90 minutes missed and exactly 60 minutes longer gives way to the watch", () => {

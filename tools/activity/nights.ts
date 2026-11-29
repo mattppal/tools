@@ -70,7 +70,7 @@ export function sourceRank(source: string): number {
 }
 
 function partialEightSleep(eight: Candidate, watch: Candidate): boolean {
-	const missed = Math.max(eight.bedStart - watch.sleepStart, watch.sleepEnd - eight.bedEnd);
+	const missed = Math.max(eight.sleepStart - watch.sleepStart, watch.sleepEnd - eight.sleepEnd);
 	return missed >= PARTIAL_EDGE_MS && watch.asleepS - eight.asleepS >= PARTIAL_LONGER_S;
 }
 
