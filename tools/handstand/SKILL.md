@@ -22,10 +22,10 @@ A step's `source`, and a cue or mistake that ends in `(src: <url>)`, shows a sma
 
 ## Content
 
-`guides.json` is an array of guides: `id`, `title`, `phase`, `okNow`, `purpose`, `setup`, `steps[{ text, source, image, alt }]`, `cues[]`, `mistakes[]`, `dose`, `advanceTest`, `safety`, `videos[{ title, url, channel }]`, `writtenSources[]`. `guides.ts` types it. To change a guide, edit the file and open a PR.
+`guides.json` is an array of guides: `id`, `title`, `phase`, `okNow`, `purpose`, `setup`, `steps[{ text, source, image, alt, frameAt? }]`, `cues[]`, `mistakes[]`, `dose`, `advanceTest`, `safety`, `videos[{ title, url, channel }]`, `writtenSources[]`. `guides.ts` types it. To change a guide, edit the file and open a PR.
 
 - `phase` starts with its number, then ` - `, then text. A parenthetical, such as `(every session)`, becomes the row's qualifier unless it only repeats the phase name.
 - Phase names live in `PHASE_TITLES` in `guides.ts`. A new phase number needs an entry there.
-- A step's `source` is its citation URL or null. `image` is a path under `steps/`, `<guide id>/<NN>.webp` with the 1-based step number in two digits, or null. `alt` describes the body position in the frame and is required when `image` is set.
+- A step's `source` is its citation URL or null. `image` is a path under `steps/`, `<guide id>/<NN>.webp` with the 1-based step number in two digits, or null. `alt` describes the body position in the frame: required with an image, left out without one. `frameAt` is coach's record of the frame time in seconds; the page ignores it.
 - Step images are WebP, 1280x720 (a vertical frame keeps its ratio with a 1280 long edge), under 150 KB each and never over 300 KB. `images.ts` imports them with `import.meta.glob`, so Vite fingerprints them into `/assets/`, served immutable behind Access and cached by the service worker for offline use. `handstand.test.ts` fails on an image without a file or alt text, or a file no step uses.
 - Never add transcripts or `transcriptFile` paths. `handstand.test.ts` fails if the word "transcript" appears in the file.

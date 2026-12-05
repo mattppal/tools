@@ -2,7 +2,7 @@ import data from "./guides.json";
 
 export type Video = { title: string; url: string; channel: string };
 
-export type Step = { text: string; source: string | null; image: string | null; alt: string | null };
+export type Step = { text: string; source: string | null } & ({ image: string; alt: string } | { image: null; alt?: null });
 
 export type Guide = {
 	id: string;
