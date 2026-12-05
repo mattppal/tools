@@ -1,0 +1,1025 @@
+[
+	{
+		"id": "wrist-prep",
+		"title": "Wrist prep (floor, kneeling or seated)",
+		"phase": "0 - prep (every session)",
+		"okNow": true,
+		"purpose": "Warm and load the wrists before any hands-on-floor work. Matt's goal is to hold a freestanding handstand in place; the wrists are the balance organ (fingers and heel of hand steer), so they get prepped first.",
+		"setup": "Floor or mat, kneeling or sitting back on your heels so you can shift load on and off the hands. Closer to your knees = less pressure; leaning forward = more. Arms straight for all of it.",
+		"steps": [
+			"Fingertips on the floor in front of you, pulse in and out of the position. Lean forward for more weight on the fingers, sit back for less. ~10. (src: https://youtu.be/mSZWSQSSEjE?t=20)",
+			"Hands flat, fingers splayed. Lift the hands off the floor while keeping the knuckle part and fingers on the ground. ~10. (src: https://youtu.be/mSZWSQSSEjE?t=58)",
+			"One hand at a time: hand up off the floor, roll side to side over each finger joint. ~10 (video says up to 20-30). (src: https://youtu.be/mSZWSQSSEjE?t=91)",
+			"Fingers apart, hands flat, arms straight: rotate the elbow pits forward and back. Slow, but not so slow it turns into a stretch. (src: https://youtu.be/mSZWSQSSEjE?t=123)",
+			"Fingers pointing out to the sides: rock side to side, pushing away from the floor, heel of the hand stays down. (src: https://youtu.be/mSZWSQSSEjE?t=160)",
+			"Fingers pointing back at your knees, arms locked out, exhale and sit back with the hands flat. If the heel of the hand lifts or you have to bend the elbows, the hands are too far from the knees: bring knees forward or fingers back. ~10. (src: https://youtu.be/mSZWSQSSEjE?t=195)",
+			"Flip the hands over (palms up, back of hand down), sit back the same way. ~10. Then rotate the elbows with straight arms; fingers tucked between your knees stops them sliding. (src: https://youtu.be/mSZWSQSSEjE?t=237)",
+			"Fingers forward, rock forward over the hands with arms locked, heel of the hand flat, exhale each time. (src: https://youtu.be/mSZWSQSSEjE?t=312)",
+			"Work dynamically (movement), not as a held stretch. Go to the point that is a good stretch but not painful. (src: https://youtu.be/mSZWSQSSEjE?t=352)",
+			"Same sequence in GMB's handstand warm-up video (part 4 of 8): fingertip pressure, heel-of-hand lift, side to side, elbow rotation, fingers out, fingers to knees, palms up, fingers forward. (src: https://youtu.be/BBbQ1FUpewk?t=0)",
+			"Progression only when this feels easy: palm pulses (palms up, fingers flat on floor, lower slowly), then negatives from a plank (pulse up, step back into plank with palms up, lower slowly). (src: https://youtu.be/xLQkpuDS1PY?t=23)"
+		],
+		"cues": [
+			"Arms locked out and heel of the hand flat in the sit-back positions. (src: https://youtu.be/mSZWSQSSEjE?t=195)",
+			"Exhale as you sit back or lean forward. (src: https://youtu.be/mSZWSQSSEjE?t=231)",
+			"Dynamic, not static; stop short of pain. (src: https://youtu.be/mSZWSQSSEjE?t=352)",
+			"Stretch Therapy: straight elbows, fingers outstretched, weight through the wrists; hold the held positions for 4 to 6 slow breaths; add load later by moving the knees back from the hands. (src: https://stretchtherapy.net/wp-content/uploads/2018/04/wrist-mobility_bodyline-exercises_handstands.pdf)"
+		],
+		"mistakes": [
+			"Bending the elbows or letting the heel of the hand lift in the fingers-to-knees position (hands too far from the knees).",
+			"Letting the fingers move while rotating the elbow pits (tuck them between the knees).",
+			"Treating it as a static stretch instead of movement."
+		],
+		"dose": "GMB video: ~10 of each movement, up to 20-30 if you want. GMB written sample program (gmb.io/handstand): wrist prep, shoulder prep and A-frame shrugs make up a ~10 min prepare block before each practice session.",
+		"advanceTest": "Circuit done with arms straight, no pain, heel of hand flat in the sit-back moves. Then (optional) the plank negatives from Antranik's video.",
+		"safety": "Stop for the day if your back tightens up. Stay on the comfortable side of the stretch; no pain.",
+		"videos": [
+			{
+				"title": "Wrist Strength & Mobility Exercises",
+				"url": "https://www.youtube.com/watch?v=mSZWSQSSEjE",
+				"channel": "GMB Fitness (Praxis)"
+			},
+			{
+				"title": "Handstand Warm-Up Routine: Prepare Your Wrists & Shoulders (Part 4 of 8)",
+				"url": "https://www.youtube.com/watch?v=BBbQ1FUpewk",
+				"channel": "GMB Fitness (Praxis)"
+			},
+			{
+				"title": "How to Strengthen Wrists for Pushups, Handstand, Planche, Gymnastics, Yoga (No equipment needed!)",
+				"url": "https://www.youtube.com/watch?v=xLQkpuDS1PY",
+				"channel": "Antranik Kizirian"
+			}
+		],
+		"writtenSources": [
+			"https://gmb.io/handstand/",
+			"https://stretchtherapy.net/wp-content/uploads/2018/04/wrist-mobility_bodyline-exercises_handstands.pdf"
+		]
+	},
+	{
+		"id": "opener-doorway-pec",
+		"title": "Warm-up opener 1: doorway pec stretch",
+		"phase": "0 - prep (after wrist prep, ~5 min block)",
+		"okNow": true,
+		"purpose": "Open the chest/front of the shoulder so the arms can go overhead without the ribs flaring. Part of the ~5 min chest/lat/upper-back opener block Matt asked for.",
+		"setup": "Standing in a doorway (or at a wall corner). Plan dose: 2 x 30 s per side.",
+		"steps": [
+			"Stand in the center of a doorway. Elbows bent, forearms on the door frame, upper arms at 90 degrees from your sides. (src: https://youtu.be/M850sCj9LHQ?t=5)",
+			"Take a small step forward until you feel a stretch across the front of the shoulders. Hold. (src: https://youtu.be/M850sCj9LHQ?t=5)",
+			"Keep it a gentle stretch and do not shrug. (src: https://youtu.be/M850sCj9LHQ?t=5)",
+			"One-arm version: forearm on the frame, elbow at 90 degrees, step inward to intensify; turn your head away from the arm to intensify more. One or two arms at a time. (src: https://youtu.be/Dmm8_S23I74?t=5)",
+			"Alternative at a wall: hand up at about 45 degrees, shoulder kept down, pull away (traction); you may feel it along the arm to the fingertips. Reach around and turn the torso so the side nearest the wall rotates, not just the back leg. Contract/relax holds of ~7 s, then small micro-movements at the end range. (src: https://youtu.be/PQ7tgOHj9vM?t=20)"
+		],
+		"cues": [
+			"Gentle stretch, no shrugging. (src: https://youtu.be/M850sCj9LHQ?t=5)",
+			"Turn the whole torso, not just the back leg (wall version). (src: https://youtu.be/PQ7tgOHj9vM?t=120)"
+		],
+		"mistakes": [
+			"Shrugging the shoulders up into the stretch.",
+			"Forcing it past a gentle stretch."
+		],
+		"dose": "Plan: 2 x 30 s per side. Videos differ: Dr. Raz holds a count of 10 x 3; Emmet uses ~7 s contract/relax holds.",
+		"advanceTest": "Arms-overhead wall test (see self-check guide) improves after the opener block; retest.",
+		"safety": "Stop for the day if your back tightens up. Move in a range that does not pinch.",
+		"videos": [
+			{
+				"title": "How to Do a Doorway Pec Stretch Exercise | 90 Degrees Abduction | MedBridge",
+				"url": "https://www.youtube.com/watch?v=M850sCj9LHQ",
+				"channel": "Medbridge"
+			},
+			{
+				"title": "Doorway Pec and Shoulder Stretch with Dr. Raz",
+				"url": "https://www.youtube.com/watch?v=Dmm8_S23I74",
+				"channel": "Center For Total Back Care"
+			},
+			{
+				"title": "Pec stretch with fascial dimension",
+				"url": "https://www.youtube.com/watch?v=PQ7tgOHj9vM",
+				"channel": "Emmet Louis"
+			}
+		],
+		"writtenSources": []
+	},
+	{
+		"id": "opener-bench-lat",
+		"title": "Warm-up opener 2: bench lat stretch, ribs tucked (butcher's block)",
+		"phase": "0 - prep (after wrist prep, ~5 min block)",
+		"okNow": true,
+		"purpose": "Stretch the lats/triceps so the arms reach overhead without arching the low back or flaring the ribs. Matt struggles to keep ribs down; this targets likely shoulder flexion.",
+		"setup": "A bench, box or chair to rest elbows on, and a stick (broomstick) or a firm yoga block to fix the hand position. Plan dose: 2 x 30 s.",
+		"steps": [
+			"Kneel at the surface. Hold a stick a little wider than shoulder width, elbows slightly closer together than the hands (this forces external rotation). Or hands against a yoga block. (src: https://youtu.be/6XSWhXMzDPU?t=381)",
+			"Rest the elbows on the bench, sit back, drop down into the stretch. Expect it to be intense for the triceps/lat. (src: https://youtu.be/6XSWhXMzDPU?t=381)",
+			"Do not arch the low back. Stay somewhat hollowed (neutral) the whole time. (src: https://youtu.be/6XSWhXMzDPU?t=402)",
+			"Make it active: push the chest toward the floor and deepen the stretch. (src: https://youtu.be/6XSWhXMzDPU?t=423)",
+			"Hold 30 s, or do 10 reps with a 10 s hold on the last. (src: https://youtu.be/6XSWhXMzDPU?t=423)",
+			"Easier lead-in: cat stretch elevated on a bench or box, back rounded, actively pushing the shoulders down. (src: https://youtu.be/azbjYMxaXPw?t=225)"
+		],
+		"cues": [
+			"Tom Merrick: avoid any arching in the lumbar spine; arching reduces the lat/triceps stretch. (src: https://youtu.be/6XSWhXMzDPU?t=402)",
+			"Ellen Henry: do not compensate with the lower back. (src: https://youtu.be/azbjYMxaXPw?t=445)",
+			"Actively push the chest/shoulders down toward the floor. (src: https://youtu.be/6XSWhXMzDPU?t=423)"
+		],
+		"mistakes": [
+			"Arching the low back to get deeper (looks like more range, is not).",
+			"Squat University's box version has elbows in a V and rounds the low back a little (https://youtu.be/5wv670fHuG4?t=518); Tom Merrick keeps neutral/hollow. Sources differ: for Matt's ribs-down goal use the tucked/neutral version."
+		],
+		"dose": "Plan: 2 x 30 s. Tom Merrick: 30 s hold, or 10 reps with a 10 s hold on the last rep.",
+		"advanceTest": "Hands reach the wall overhead with the low back staying on the wall (self-check / rib-flare test).",
+		"safety": "Stop for the day if your back tightens up. Move in a range that does not pinch.",
+		"videos": [
+			{
+				"title": "Overhead Shoulder Mobility Routine (BETTER HANDSTANDS!)",
+				"url": "https://www.youtube.com/watch?v=6XSWhXMzDPU",
+				"channel": "Tom Merrick"
+			},
+			{
+				"title": "Overhead Shoulder Mobility for Handstands",
+				"url": "https://www.youtube.com/watch?v=azbjYMxaXPw",
+				"channel": "Ellen Henry"
+			},
+			{
+				"title": "The Ultimate Thoracic Mobility Routine (Get Rid of Stiffness Fast!)",
+				"url": "https://www.youtube.com/watch?v=5wv670fHuG4",
+				"channel": "Squat University"
+			}
+		],
+		"writtenSources": [
+			"https://emmetlouis.com/knowledge-base/fixing-arched-back-in-handstand/"
+		]
+	},
+	{
+		"id": "opener-thoracic-extension",
+		"title": "Warm-up opener 3: thoracic extension over a foam roller or bench",
+		"phase": "0 - prep (after wrist prep, ~5 min block)",
+		"okNow": true,
+		"purpose": "Get motion from the mid/upper back (not the low back) when the arms go overhead.",
+		"setup": "Foam roller on the floor (or a bench/box). Plan dose: 1 x 8-10 reps.",
+		"steps": [
+			"Sit with the roller behind you, knees bent. Interlock fingers behind the head, elbows in. (src: https://youtu.be/BNKLoFZqFGk?t=25)",
+			"Roller under the bottom of the shoulder blades (mid-back, not too low). Lean back over it, hips on the floor, knees bent. (src: https://youtu.be/BNKLoFZqFGk?t=46)",
+			"Breathe, then sit up, move the roller up a little and repeat, working up the mid-back. (Coury & Buehler: 5 deep breaths per spot.) (src: https://youtu.be/BNKLoFZqFGk?t=66)",
+			"Support the neck with the fingers, elbows together, and pivot from the mid-back, not the neck. Inch up one segment at a time. (src: https://youtu.be/2H5HsTsG-s0?t=28)",
+			"Arms-overhead version: roller under the shoulder blades, brace the core, small rocks back and forth with the arms overhead; do not take the motion from the low back. 15-20 small reps per spot (Squat University). Retest the overhead reach afterward. (src: https://youtu.be/5wv670fHuG4?t=313)",
+			"Box version: kneel at a box with a stick, drop the chest toward the floor. (src: https://youtu.be/5wv670fHuG4?t=476)"
+		],
+		"cues": [
+			"Pivot from the mid-back, not the neck. (src: https://youtu.be/2H5HsTsG-s0?t=28)",
+			"Small motions; if all the motion is coming from the low back it is not helping the upper back. (src: https://youtu.be/5wv670fHuG4?t=373)"
+		],
+		"mistakes": [
+			"Letting the head flop back with no support.",
+			"Getting the range from the low back instead of the upper back.",
+			"Roller too low on the spine."
+		],
+		"dose": "Plan: 1 x 8-10 reps total. Sources: 5 breaths per spot (Coury & Buehler); 15-20 reps per spot (Squat University).",
+		"advanceTest": "Overhead reach on the wall improves on retest.",
+		"safety": "Stop for the day if your back tightens up. Move in a range that does not pinch.",
+		"videos": [
+			{
+				"title": "Foam Roll: Mid-Back (Thoracic) Extension",
+				"url": "https://www.youtube.com/watch?v=BNKLoFZqFGk",
+				"channel": "Coury & Buehler Physical Therapy"
+			},
+			{
+				"title": "How to Perform Thoracic Extension with a Foam Roller for Back Pain Relief",
+				"url": "https://www.youtube.com/watch?v=2H5HsTsG-s0",
+				"channel": "Momenta Chiropractic"
+			},
+			{
+				"title": "The Ultimate Thoracic Mobility Routine (Get Rid of Stiffness Fast!)",
+				"url": "https://www.youtube.com/watch?v=5wv670fHuG4",
+				"channel": "Squat University"
+			}
+		],
+		"writtenSources": []
+	},
+	{
+		"id": "opener-wall-slides",
+		"title": "Warm-up opener 4: wall slides, low back flat",
+		"phase": "0 - prep (after wrist prep, ~5 min block)",
+		"okNow": true,
+		"purpose": "Active overhead reach with the low back glued to the wall: the working version of the arms-overhead rib test.",
+		"setup": "Wall. Plan dose: 2 x 8 slow.",
+		"steps": [
+			"Stand flat against the wall: shoulder blades, middle back, low back and butt all touching. If needed step the feet away and push the butt-up region into the wall. (src: https://youtu.be/hTBfCvMkrfs?t=0)",
+			"Arms flat on the wall. Slide them up as high as you can, keeping elbows, forearms and hands touching the wall. (src: https://youtu.be/hTBfCvMkrfs?t=22)",
+			"Go slow. When the low back starts to push out, that is your current height. Come down and repeat. (src: https://youtu.be/hTBfCvMkrfs?t=43)",
+			"Variation (scapular wall slide): forearms on the wall a bit closer than shoulder width, round the shoulders (protract), slide up and down. Do not let the arms flare out. 10 reps. (src: https://youtu.be/6XSWhXMzDPU?t=566)"
+		],
+		"cues": [
+			"Everything touching the wall as long as you can; slow. (src: https://youtu.be/hTBfCvMkrfs?t=22)",
+			"Keep a consistent distance between the arms (no flaring). (src: https://youtu.be/6XSWhXMzDPU?t=608)"
+		],
+		"mistakes": [
+			"Low back peeling off the wall (counts as the end of your range).",
+			"Arms flaring out to the sides (scapular version)."
+		],
+		"dose": "Plan: 2 x 8 slow. Tom Merrick's scapular version: 10 reps.",
+		"advanceTest": "Hands climb higher with the low back still on the wall; matches the rib-flare test.",
+		"safety": "Stop for the day if your back tightens up. Move in a range that does not pinch.",
+		"videos": [
+			{
+				"title": "Shoulder Mobility Exercise #2 - Back flat against wall",
+				"url": "https://www.youtube.com/watch?v=hTBfCvMkrfs",
+				"channel": "Andrew Arnold"
+			},
+			{
+				"title": "Overhead Shoulder Mobility Routine (BETTER HANDSTANDS!)",
+				"url": "https://www.youtube.com/watch?v=6XSWhXMzDPU",
+				"channel": "Tom Merrick"
+			}
+		],
+		"writtenSources": []
+	},
+	{
+		"id": "opener-band-dislocates",
+		"title": "Warm-up opener 5: band (or stick) dislocates / pass-throughs",
+		"phase": "0 - prep (after wrist prep, ~5 min block)",
+		"okNow": true,
+		"purpose": "Move the shoulder through overhead range; GMB's version pushes up first so the chest opens instead of the hips shoving forward.",
+		"setup": "Light resistance band (or broomstick), wide grip to start. Plan dose: 1 x 10.",
+		"steps": [
+			"Light band, wide hands. Big circle: up over the head and down behind the body, elbows straight. Squeeze from the pecs, keep good posture. (src: https://youtu.be/nikVq2pMVg4?t=0)",
+			"Stick version, hands wide: push up toward the ceiling as high as you can, then pull back. Keep the hips from going forward, head relaxed. You should feel it in the chest too. (src: https://youtu.be/vP8YmmRMz6I?t=0)",
+			"Second stick version: bring the stick down to the shoulders, then extend the arms back with the shoulders kept down. Do not muscle it; do not let the hips come forward. (src: https://youtu.be/vP8YmmRMz6I?t=105)",
+			"Narrow the grip gradually as it gets easier. (src: https://youtu.be/vP8YmmRMz6I?t=0)"
+		],
+		"cues": [
+			"Push up first, then pull back (GMB). (src: https://youtu.be/vP8YmmRMz6I?t=20)",
+			"Hips do not drift forward; head relaxed. (src: https://youtu.be/vP8YmmRMz6I?t=43)",
+			"Elbows straight (band version). (src: https://youtu.be/nikVq2pMVg4?t=17)"
+		],
+		"mistakes": [
+			"Hips shoving forward / ribs flaring to get the stick back.",
+			"Starting with the hands too close."
+		],
+		"dose": "Plan: 1 x 10 slow reps. Sources: GMB stretch holds up to ~30 s; Tom Morrison (band) trains 4 x 20 as warm-up (his own dosing, not Matt's).",
+		"advanceTest": "Pass-through with a narrower grip, ribs and hips quiet.",
+		"safety": "Stop for the day if your back tightens up. Move in a range that does not pinch.",
+		"videos": [
+			{
+				"title": "Shoulder Dislocatations / Passthroughs with a Resistance Band! An exercise you dont want to miss.",
+				"url": "https://www.youtube.com/watch?v=nikVq2pMVg4",
+				"channel": "Tom Morrison"
+			},
+			{
+				"title": "Shoulder Dislocates for Shoulder Flexibility",
+				"url": "https://www.youtube.com/watch?v=vP8YmmRMz6I",
+				"channel": "GMB Fitness (Praxis)"
+			}
+		],
+		"writtenSources": []
+	},
+	{
+		"id": "band-shoulder-yuri",
+		"title": "Yuri's band shoulder drill (Kit Laughlin demo) and Yuri's no-equipment shoulder warm-up",
+		"phase": "0 - prep (optional extra after the opener block)",
+		"okNow": true,
+		"purpose": "Mobility for the shoulder girdle in all positions, with the joint under traction. Mobility, not strength: use a light band.",
+		"setup": "Band anchored to a fixed point; stand back to put the arm under traction (further away = more tension). Yuri's own video is the no-equipment version below; Kit's video is the band version.",
+		"steps": [
+			"Band of suitable thickness. Reach the hand through it, stand back so the shoulder is under traction. (src: https://youtu.be/zdwEWchSjrI?t=90)",
+			"Sequence 1: reach the band away, lift the shoulder up to the ear, back, down, reach forward; reverse. Keep the arm as straight as possible; only the shoulder moves. (src: https://youtu.be/zdwEWchSjrI?t=111)",
+			"Sequence 2: with the joint under traction, set the shoulder in a position (protract, retract, lift, press) and draw figure-eights (vertical and horizontal). (src: https://youtu.be/zdwEWchSjrI?t=154)",
+			"Turn side-on and repeat: pull back, reach out, lift, depress; then the arm-behind-back version. (src: https://youtu.be/zdwEWchSjrI?t=196)",
+			"Find a point that feels like it needs work, add a little tension, and move the arm inside the joint there. (src: https://youtu.be/zdwEWchSjrI?t=598)",
+			"Tom Merrick's version of Yuri's band exercise: shoulder moves from full external to full internal rotation with a straight arm, 10 reps per side, controlled, not 'armsy'. (src: https://youtu.be/6XSWhXMzDPU?t=196)",
+			"No-equipment version (Yuri): arms overhead, 45 degrees above horizontal, out to the side (T), 45 degrees below, arms down. In each position: reach out and pull in, pulse (up-down, forward-back, side-side), circles both ways, then rotation. About a couple of minutes total. (src: https://youtu.be/zXdg39flFZE?t=0)"
+		],
+		"cues": [
+			"Light band: range of motion matters more than strength here. (src: https://youtu.be/zdwEWchSjrI?t=1)",
+			"Keep the arm straight and move the shoulder. (src: https://youtu.be/zdwEWchSjrI?t=150)",
+			"Yuri: keep it simple and make it your own. (src: https://youtu.be/zXdg39flFZE?t=320)"
+		],
+		"mistakes": [
+			"Using a band that is too heavy.",
+			"Bending the arm instead of moving the shoulder."
+		],
+		"dose": "Kit gives no counts. Yuri's no-equipment sequence: a couple of minutes; 10 of each if you like. Tom Merrick: 10 reps per side.",
+		"advanceTest": "Moves through all positions without a catch; overhead wall test improves.",
+		"safety": "Stop for the day if your back tightens up. Move in a range that does not pinch.",
+		"videos": [
+			{
+				"title": "Shoulder mobility sequence | Yuri's band drill",
+				"url": "https://www.youtube.com/watch?v=zdwEWchSjrI",
+				"channel": "Kit Laughlin (Stretch Therapy)"
+			},
+			{
+				"title": "Simple shoulder warmup sequence for Handstands or Calisthenics",
+				"url": "https://www.youtube.com/watch?v=zXdg39flFZE",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Overhead Shoulder Mobility Routine (BETTER HANDSTANDS!)",
+				"url": "https://www.youtube.com/watch?v=6XSWhXMzDPU",
+				"channel": "Tom Merrick"
+			}
+		],
+		"writtenSources": []
+	},
+	{
+		"id": "self-check",
+		"title": "Self-check: wrist extension, overhead shoulder/rib wall test, hollow/dish",
+		"phase": "0 - prep (test now, retest every 2-4 weeks)",
+		"okNow": true,
+		"purpose": "Find out whether the 'skill gap' read holds: Matt thinks he has the upper-body strength and it is mostly skill. This is his self-assessment, not a verified fact; these tests show whether wrists, shoulder flexion or trunk position are limiters.",
+		"setup": "Wall, floor space, phone/tripod to film. The inverted checks (wall walk height, chest-to-wall hold time) live in the wall-walk and chest-to-wall hold guides.",
+		"steps": [
+			"Wrist: hands on the floor, fingers forward, see how far you can extend the wrists. Check once, stretch/prep a bit, check again. If you cannot extend fully, handstands are not off; it means extra wrist prep that day. (src: https://youtu.be/RywsPdDmqnM?t=21)",
+			"Wrist target: Stretch Therapy lists full (90 degrees plus) wrist flexion and extension as the aim of its wrist sequence. (src: https://stretchtherapy.net/wp-content/uploads/2018/04/wrist-mobility_bodyline-exercises_handstands.pdf)",
+			"Overhead shoulder: stand a little away from a wall, lean back so hips and lower back press into the wall (bend the knees to flatten the back). Raise both arms overhead, keeping the lower back on the wall. (src: https://youtu.be/hILHqNzlZkc?t=21)",
+			"Pass: the hands reach the wall without the head going forward or the low back arching. Tom Merrick: touching the wall at shoulder width with the low back connected is a pass. (src: https://youtu.be/jmF7prkqDho?t=166)",
+			"Fail: the only way to reach the wall is to push the head forward and arch the lower back. (src: https://youtu.be/hILHqNzlZkc?t=47)",
+			"Second check (Emmet): hands up in the 90-90 position (90 degrees at the shoulder, 90 at the elbow) should be easy. If you cannot get there but can with the hands out wider, Emmet says that points to the lats (also pec minor and thoracic extension), so those are what the openers work on. (src: https://youtu.be/hILHqNzlZkc?t=56)",
+			"Hollow/dish on the floor: lie down, bend the knees and lift the legs, tuck the chin, reach the arms toward the heels, shoulders low (not a crunch), lower back pressed into the floor. (src: https://youtu.be/LlDNef_Ztsc?t=0)",
+			"Gradually straighten the legs, then lower them, then bring the arms overhead, as long as the lower back stays on the floor. If it floats up, go back to an easier version. (src: https://youtu.be/LlDNef_Ztsc?t=61)",
+			"Hollow-then-arms-overhead test (Emmet): get hollow, repeat the test and lift the arms up. If you lose the hollow at any point or cannot get the arms over without going into lumbar extension, you failed the test and Emmet says to work on mobility before training handstands. (src: https://youtu.be/hILHqNzlZkc?t=89)",
+			"Film it: GMB suggests taking video of yourself doing the shoulder assessments; Ellen Henry suggests filming or taking a mental note of how far from the wall you are, then retesting after her routine. (src: https://youtu.be/RywsPdDmqnM?t=63)"
+		],
+		"cues": [
+			"Lower back never leaves the wall or floor. (src: https://youtu.be/hILHqNzlZkc?t=21)",
+			"Retest after the openers. (src: https://youtu.be/azbjYMxaXPw?t=111)"
+		],
+		"mistakes": [
+			"Cheating the wall test by arching the low back or poking the head forward.",
+			"Counting a hollow where the lower back lifts."
+		],
+		"dose": "Test once now, then retest every couple of weeks (GMB: repeat the assessment regularly since every day is different). No set/rep dose.",
+		"advanceTest": "Hands reach the wall with the lower back on it, wrists extend without pain, hollow holds with the low back down. If not, spend more time on the opener block before pushing the inverted phases.",
+		"safety": "Stop for the day if your back tightens up. The hollow/dish test loads the trunk; use the bent-knee version and skip it if anything pulls. Tom Merrick argues long hollow-hold drills are not required for a straight handstand (https://youtu.be/jmF7prkqDho?t=41), so treat the hollow as a check, not a training goal.",
+		"videos": [
+			{
+				"title": "Handstand Training: Assessing Your Weak Points (Part 2 of 8)",
+				"url": "https://www.youtube.com/watch?v=RywsPdDmqnM",
+				"channel": "GMB Fitness (Praxis)"
+			},
+			{
+				"title": "Handstand Shoulder Mobility Test",
+				"url": "https://www.youtube.com/watch?v=hILHqNzlZkc",
+				"channel": "Emmet Louis"
+			},
+			{
+				"title": "Why Your Handstand Isn't Straight (And How To Fix It!)",
+				"url": "https://www.youtube.com/watch?v=jmF7prkqDho",
+				"channel": "Tom Merrick"
+			},
+			{
+				"title": "Overhead Shoulder Mobility for Handstands",
+				"url": "https://www.youtube.com/watch?v=azbjYMxaXPw",
+				"channel": "Ellen Henry"
+			},
+			{
+				"title": "Hollow Body Hold Progression - Gymnastic Core Stability Exercise",
+				"url": "https://www.youtube.com/watch?v=LlDNef_Ztsc",
+				"channel": "GMB Fitness (Praxis)"
+			},
+			{
+				"title": "Handstand Conditioning: Strength & Endurance Exercises (Part 7 of 8)",
+				"url": "https://www.youtube.com/watch?v=PgiM-qKg-DQ",
+				"channel": "GMB Fitness (Praxis)"
+			}
+		],
+		"writtenSources": [
+			"https://gmb.io/handstand/",
+			"https://stretchtherapy.net/wp-content/uploads/2018/04/wrist-mobility_bodyline-exercises_handstands.pdf"
+		]
+	},
+	{
+		"id": "rib-flare-test",
+		"title": "Rib flare: hollow arms-by-sides vs arms-overhead test, plus cues",
+		"phase": "0 - prep (test now; cues carry into every phase)",
+		"okNow": true,
+		"purpose": "Matt struggles to keep the ribs down. This separates 'core can't hold it' from 'shoulders can't flex that far', and gives cues to use in the wall holds.",
+		"setup": "Wall or floor. Film yourself from the side if you can.",
+		"steps": [
+			"Hollow test (Emmet): lie in a hollow with the arms by your sides, lower back flat. Check you are hollow. (src: https://youtu.be/hILHqNzlZkc?t=87)",
+			"Now repeat and lift the arms overhead. If you lose the hollow at any point, or cannot get the arms over without going into lumbar extension (the low back arching / ribs flaring), you fail and need mobility work before handstands. (src: https://youtu.be/hILHqNzlZkc?t=89)",
+			"What it points to (Emmet's wall version): if you cannot get the arms up at shoulder width but can with the hands wider, that is lats, plus pec minor and thoracic extension. The openers in the warm-up block target those. (src: https://youtu.be/hILHqNzlZkc?t=67)",
+			"Standing version: back to the wall, hips and lower back pressed in, raise the arms overhead; do the hands reach the wall with the low back connected? (src: https://youtu.be/jmF7prkqDho?t=166)",
+			"Cue 1 - push taller: maximally elevate your shoulders as hard as you can. (src: https://youtu.be/jmF7prkqDho?t=285)",
+			"Cue 2 - tuck the ribs in: try to suck the sternum in as you push the arms overhead. (src: https://youtu.be/jmF7prkqDho?t=295)",
+			"Cue 3 - pelvic tuck (posterior tilt) if the line is still off: squeeze the glutes a little and draw the belly button toward the spine. Practice standing still first, then against the wall upside down. (src: https://youtu.be/jmF7prkqDho?t=333)",
+			"Chest-to-wall cue (Ollie Cole): tuck the tailbone into a hollow body line; push the shoulders to the ears and push taller to open the shoulders so the hips come over. (src: https://youtu.be/q-BIGXQRWGk?t=0)",
+			"Full-body tension (Antranik): squeeze the glutes, push through the shoulders, point the toes. (src: https://youtu.be/q6Xcsw0O23I?t=40)"
+		],
+		"cues": [
+			"Push taller. (Tom Merrick)",
+			"Tuck the ribs in / sternum in as arms go overhead. (Tom Merrick)",
+			"Squeeze the glutes and draw the belly button to the spine. (Tom Merrick)"
+		],
+		"mistakes": [
+			"Emmet (written page, 2014, still endorsed in 2020): the 'ribs down' cue is one of the worst for this, because most beginners lack the scapular mobility for the shoulder flexion a handstand needs, so they arch the low back or flare the ribs to get there (https://emmetlouis.com/knowledge-base/fixing-arched-back-in-handstand/). Tom Merrick does cue 'tuck the ribs in', but as a sternum/shoulder-position cue with push taller. Sources differ; mobility first.",
+			"Tom Merrick: you do not need long hollow-hold body-line drills to get a straight line; he calls that a myth (https://youtu.be/jmF7prkqDho?t=41) and says balance first, line later (https://youtu.be/jmF7prkqDho?t=395)."
+		],
+		"dose": "Test now and after each opener block. Cues: use them on every wall hold and balance attempt.",
+		"advanceTest": "Arms overhead with the hollow intact and the low back on the wall; then the same line in the chest-to-wall hold.",
+		"safety": "Stop for the day if your back tightens up. Hollow work: bent knees, skip if anything pulls.",
+		"videos": [
+			{
+				"title": "Handstand Shoulder Mobility Test",
+				"url": "https://www.youtube.com/watch?v=hILHqNzlZkc",
+				"channel": "Emmet Louis"
+			},
+			{
+				"title": "Why Your Handstand Isn't Straight (And How To Fix It!)",
+				"url": "https://www.youtube.com/watch?v=jmF7prkqDho",
+				"channel": "Tom Merrick"
+			},
+			{
+				"title": "Chest-to-Wall Handstand: The Drill That Builds Real Alignment",
+				"url": "https://www.youtube.com/watch?v=q-BIGXQRWGk",
+				"channel": "Ollie Cole"
+			},
+			{
+				"title": "The Best Handstand Drill To Get OFF The Wall! (Heel Pulls with Antranik)",
+				"url": "https://www.youtube.com/watch?v=q6Xcsw0O23I",
+				"channel": "Antranik Kizirian"
+			}
+		],
+		"writtenSources": [
+			"https://emmetlouis.com/knowledge-base/fixing-arched-back-in-handstand/"
+		]
+	},
+	{
+		"id": "wall-walk",
+		"title": "Chest-to-wall wall walk (push-up position to chest-to-wall)",
+		"phase": "1 - straight line at the wall",
+		"okNow": true,
+		"purpose": "Build straight-arm support and control to reach the chest-to-wall line, and be comfortable inverted. Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"setup": "Bare feet or light shoes, a flat wall, a hard flat floor. Start in a push-up position with the feet near the wall.",
+		"steps": [
+			"Push-up position. Walk the feet up the wall, walk the hands in, one step at a time. Make every step deliberate; roll through the fingers. (src: https://youtu.be/vhGZIT_FbXo?t=0)",
+			"Elbows straight (bent is much heavier). Shoulders stay over the hands. Do not lean the weight into the wall. (src: https://youtu.be/fj6lKSg5bSM?t=83)",
+			"Pause 1-2 seconds on each hand as you step. You do not have to go all the way up: halfway is fine. Keep the feet light. (src: https://youtu.be/fj6lKSg5bSM?t=42)",
+			"At the top: point the toes so you do not push off them; upper chest near the wall (it does not have to touch) gives a flat shape. (src: https://youtu.be/vhGZIT_FbXo?t=144)",
+			"Look between your hands with a loose, hanging neck; looking at the floor gives balance feedback. (src: https://youtu.be/vhGZIT_FbXo?t=247)",
+			"Come down by reversing everything, slowly, finishing in push-up position. (src: https://youtu.be/fj6lKSg5bSM?t=124)",
+			"GMB wall-walk check: go only as high as you can with confidence, slowly. (src: https://youtu.be/RywsPdDmqnM?t=105)",
+			"Scaled start (Emmet 45-degree body-line drill): push-up position, step one foot then both up the wall, push through the shoulders with the shoulders in line with the ears, step down. Panic-proof: you can just step a foot down. (src: https://youtu.be/6jm4R3K4sJA?t=0)",
+			"Make it harder: go slowly 'like sneaking up on prey'; or collapse and push; or do ~10 in a row. (src: https://youtu.be/vhGZIT_FbXo?t=82)"
+		],
+		"cues": [
+			"Breathe the whole time; Yuri says you should be able to hold a conversation at any height. (src: https://youtu.be/pyzHZhUjJQo?t=50)",
+			"Never lean your weight into the wall, or you are not teaching yourself to stand. (src: https://youtu.be/vhGZIT_FbXo?t=41)"
+		],
+		"mistakes": [
+			"Leaning into the wall.",
+			"Bending the elbows (much heavier).",
+			"Fast, jerky steps.",
+			"Pushing off the toes at the top."
+		],
+		"dose": "Yuri: repeat many times; if you can do 2-3 (later says 5) in a row cleanly you are strong enough for handstand. Plan: 3-5 slow walks per session before the holds.",
+		"advanceTest": "5 clean controlled walk-ups; feels like conversation-level effort at the top (Yuri).",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "Wall Handstand Walks Tutorial (Strength, Balance & Alignment Drills)",
+				"url": "https://www.youtube.com/watch?v=vhGZIT_FbXo",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "3 Ways to get into a Chest-To-Wall Handstand",
+				"url": "https://www.youtube.com/watch?v=fj6lKSg5bSM",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Inverted 45 degree bodyline drill",
+				"url": "https://www.youtube.com/watch?v=6jm4R3K4sJA",
+				"channel": "Emmet Louis"
+			},
+			{
+				"title": "Handstand Training: Assessing Your Weak Points (Part 2 of 8)",
+				"url": "https://www.youtube.com/watch?v=RywsPdDmqnM",
+				"channel": "GMB Fitness (Praxis)"
+			}
+		],
+		"writtenSources": [
+			"https://www.yuri-mar.com/blog/2018/6/20/handstand-wall-walk",
+			"https://gmb.io/freestanding-handstand/"
+		]
+	},
+	{
+		"id": "ctw-hold",
+		"title": "Chest-to-wall handstand hold (the straight line)",
+		"phase": "1 - straight line at the wall",
+		"okNow": true,
+		"purpose": "Hold a stacked, straight handstand line against the wall without leaning on it. This is the line Matt carries into freestanding: his goal is a freestanding handstand he can hold in place. Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"setup": "Hands shoulder width, a few cm to ~a hand from the wall (walk in until the hands are close), a phone to film side-on.",
+		"steps": [
+			"Enter by the wall walk (preferred), or cartwheel in. (src: https://youtu.be/fj6lKSg5bSM?t=0)",
+			"Hands shoulder width, arms locked, core and glutes engaged, full-body tension. (src: https://youtu.be/olA58oW-21A?t=42)",
+			"Aim for a straight line that feels like a hollow hold flipped 90 degrees, as tall as possible. (src: https://youtu.be/olA58oW-21A?t=63)",
+			"Walk the hands closer to the wall and the feet flatter so the weight sits over the hands. (src: https://youtu.be/q-BIGXQRWGk?t=42)",
+			"Don't just rest the hips against the wall: look back toward the wall, push taller and open the shoulders so the hips come over. (src: https://youtu.be/q-BIGXQRWGk?t=62)",
+			"If the full stack is too much, hold a slight incline (a little away from the wall) and stack more over time. (src: https://youtu.be/olA58oW-21A?t=105)",
+			"Hold and breathe. Comfort = holding ~30 s without extra tension, relaxed enough to talk. (src: https://youtu.be/pyzHZhUjJQo?t=50)"
+		],
+		"cues": [
+			"Push taller; shoulders to the ears.",
+			"Hollow-body tuck of the tailbone (Ollie Cole).",
+			"No part of the chest should be touching the wall, only the feet (Andrew Alinda). (src: https://youtu.be/olA58oW-21A?t=84)"
+		],
+		"mistakes": [
+			"Resting against the wall with the hips pushed into it. (src: https://youtu.be/q-BIGXQRWGk?t=84)",
+			"Believing you have a good line without checking: film it (Andrew Alinda).",
+			"Source disagreement: Yuri's wall walk has upper chest, hips and feet touching the wall for a flat shape (https://youtu.be/vhGZIT_FbXo?t=164); Andrew Alinda says nothing but the feet should touch. Pick one and keep the weight in the hands."
+		],
+		"dose": "GMB written: 20-30 s for 3+ sets is a good approximate measure before working on balancing. Ollie Cole: work up to accumulating 60 s; once there, 2-3 sets per session, 2-3x/week. Handstand Factory's Hold program aims at a 60 s hold (handstandfactory.com/articles/build-handstand-endurance).",
+		"advanceTest": "20-30 s x 3+ with a straight, filmed line (GMB). Conservative: 60 s total (Ollie Cole).",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "Seminar Excerpt: Scaling a Chest to Wall Handstand and the Importance of Breathing",
+				"url": "https://www.youtube.com/watch?v=pyzHZhUjJQo",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Chest To Wall Handstand | STRONG & STRAIGHT Handstands",
+				"url": "https://www.youtube.com/watch?v=olA58oW-21A",
+				"channel": "Andrew Alinda"
+			},
+			{
+				"title": "Chest-to-Wall Handstand: The Drill That Builds Real Alignment",
+				"url": "https://www.youtube.com/watch?v=q-BIGXQRWGk",
+				"channel": "Ollie Cole"
+			},
+			{
+				"title": "Wall Handstand Walks Tutorial (Strength, Balance & Alignment Drills)",
+				"url": "https://www.youtube.com/watch?v=vhGZIT_FbXo",
+				"channel": "Yuri Marmerstein"
+			}
+		],
+		"writtenSources": [
+			"https://gmb.io/freestanding-handstand/"
+		]
+	},
+	{
+		"id": "finger-pressure-shift",
+		"title": "Finger pressure / weight shift at the wall (balance with the hands)",
+		"phase": "2 - finger balance and exit",
+		"okNow": true,
+		"purpose": "Learn to steer with heel of hand and fingers: the balance engine for holding a freestanding handstand in place. Walking on the hands steps under the fall; this teaches correcting the fall.",
+		"setup": "Chest-to-wall (feet very light on the wall) or back-to-wall, bare feet, hard flat floor. Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"steps": [
+			"Chest to wall: use only the hands. Feet very light; the wall helps you get into balance, not hold it. (src: https://youtu.be/awZ1uTYjQgI?t=82)",
+			"Push in with the heel of the hand so the weight moves toward the fingers; push with the fingers and you come back. (src: https://youtu.be/awZ1uTYjQgI?t=122)",
+			"Back to wall it is the opposite: push with the fingers to get away from the wall, then come back. (src: https://youtu.be/awZ1uTYjQgI?t=142)",
+			"Feet just barely slide off: they only move because the hands moved the body. No kicking, no pushing off the wall, no body-position change. (src: https://youtu.be/awZ1uTYjQgI?t=122)",
+			"Come off for a second, 1-2, back; 1-2-3, back. Don't get greedy: five 2-second pulses beat one 5-second fall. (src: https://youtu.be/awZ1uTYjQgI?t=292)",
+			"Falling forward, push with the fingers into the floor; falling back, lift (heel) which brings you forward. Late push = fall. (src: https://youtu.be/VzJPPg8u46g?t=20)",
+			"Where the weight sits: heel gives most stability, fingers/knuckle more reach. Yuri's general recommendation is about halfway between heel and knuckle, slightly toward the knuckle; in a pure standing hold go as far back on the heel as you can without losing balance. Don't let the shoulders get in front of the hands. (src: https://youtu.be/VzJPPg8u46g?t=148)",
+			"Knuckles down is not required: it gives more surface area, but some hand balancers cup the hand. Experiment. (src: https://youtu.be/GWbTCPbV8nk?t=61)",
+			"Shrug (Kyle Weiger): train the difference between a 100% max shrug and a sustainable 70-80%; when you feel yourself falling, push up more through the shoulders. (src: https://youtu.be/CgzDDYiMh8c?t=123)"
+		],
+		"cues": [
+			"Heel pushes you in, fingers push you back (chest-to-wall).",
+			"Minimal movement, maximal awareness.",
+			"Feet should not push off; if they repel off the wall it is a no-rep (Yuri). (src: https://youtu.be/7HPMhZgsYE0?t=61)"
+		],
+		"mistakes": [
+			"Pushing off the wall with the feet, or touching with head/shoulders, which teaches the wrong thing. (src: https://youtu.be/7HPMhZgsYE0?t=61)",
+			"Using hips and shoulders to balance instead of the fingers (layer two, less efficient). (src: https://youtu.be/7HPMhZgsYE0?t=192)",
+			"Getting greedy on hold time and falling."
+		],
+		"dose": "Videos give counts, not sets: 1-2-3 s pulses (Yuri). Plan dose (not in the video): 5-8 pulses per set x 3 sets, rest fully, 3-4x/week as part of a 10-15 min session.",
+		"advanceTest": "A few seconds off the wall on purpose, with the hands doing it, both directions. Then phase 2 scissor and phase 3.",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "Putting Handstand Balance Together (Hands, Shoulders & Precision Drills)",
+				"url": "https://www.youtube.com/watch?v=awZ1uTYjQgI",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Where to Put Weight in Your Hands for Handstands (Balance & Efficiency)",
+				"url": "https://www.youtube.com/watch?v=VzJPPg8u46g",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Hand Positioning for Handstands | Improve Your Balance with Proper Technique",
+				"url": "https://www.youtube.com/watch?v=GWbTCPbV8nk",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Layers of Balance Using the Wall (Hand, Hip & Shoulder Control)",
+				"url": "https://www.youtube.com/watch?v=7HPMhZgsYE0",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "The Handstand Shrug: The Small Movement That Saves Your Handstand",
+				"url": "https://www.youtube.com/watch?v=CgzDDYiMh8c",
+				"channel": "Kyle Weiger Handstand Coach"
+			}
+		],
+		"writtenSources": [
+			"https://gmb.io/freestanding-handstand/"
+		]
+	},
+	{
+		"id": "scissor-off-wall",
+		"title": "Scissor the leg off the wall into balance (wall scissor drill)",
+		"phase": "2 - finger balance and exit",
+		"okNow": true,
+		"purpose": "Leave the wall with a controlled leg scissor instead of flicking off the toes, bridging to freestanding.",
+		"setup": "Chest-to-wall (or back-to-wall for the entry version), light touch, a clear floor to bail. Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"steps": [
+			"Start from the finger-pressure drill: use the hands to come off the wall, then close the legs. Move further from the wall over time. (src: https://youtu.be/awZ1uTYjQgI?t=333)",
+			"Gentle and deliberate, no sudden moves: like sneaking up on an animal. (src: https://youtu.be/awZ1uTYjQgI?t=354)",
+			"Feet together as you come off: 'no feet separation, feet move together' was the correction Yuri made for a student. (src: https://youtu.be/7HPMhZgsYE0?t=166)",
+			"Keep the shoulders still while you come off: ideal is that the body stays in the same pose and only the hands move. (src: https://youtu.be/7HPMhZgsYE0?t=82)",
+			"GMB: from chest-to-wall, scissor into balance rather than flicking off your toes, which often adds too much momentum and breaks your line. Keep the push through the shoulders and tension in the legs. (src: https://gmb.io/freestanding-handstand/)"
+		],
+		"cues": [
+			"Hands first, legs follow.",
+			"No flicking off the toes.",
+			"Consistency over a one-off: marksmanship (Yuri)."
+		],
+		"mistakes": [
+			"Pushing or flicking off the wall.",
+			"Shoulder movement as you leave the wall.",
+			"Using hip corrections instead of fingers."
+		],
+		"dose": "Videos: count of 1-2 s, repeated for consistency (Yuri). Plan dose (not in the videos): 3-5 scissors per side per set, 3 sets, as a minority of the session while freestanding is new (GMB 70% wall / 30% freestanding).",
+		"advanceTest": "Come off the wall by the scissor, hold a few seconds, bail or return safely, repeated on both sides.",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "Putting Handstand Balance Together (Hands, Shoulders & Precision Drills)",
+				"url": "https://www.youtube.com/watch?v=awZ1uTYjQgI",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Layers of Balance Using the Wall (Hand, Hip & Shoulder Control)",
+				"url": "https://www.youtube.com/watch?v=7HPMhZgsYE0",
+				"channel": "Yuri Marmerstein"
+			}
+		],
+		"writtenSources": [
+			"https://gmb.io/freestanding-handstand/"
+		]
+	},
+	{
+		"id": "b2w-soft-kick-heel-pulls",
+		"title": "Back-to-wall soft kick: twinkle toes, heel pulls, heel-to-wall",
+		"phase": "2 - finger balance and exit",
+		"okNow": true,
+		"purpose": "Back-to-wall entry skill and finger control without overkicking or banana back. Matt is already doing back-to-wall handstands: this tunes them.",
+		"setup": "Hard flat floor (not grass, carpet or sand for heel pulls), wall behind you. Hands about a foot-to-wall away for twinkle toes (see below). Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"steps": [
+			"Back to wall, about 3 inches away, only the heels touch. Head does not touch (head pushing is an ego habit, not a technique). (src: https://youtu.be/J2rKB3QHP3Y?t=0)",
+			"Hold still, relax, breathe. A minute is a marker of comfort, but also whether you could take a correction. (src: https://youtu.be/J2rKB3QHP3Y?t=41)",
+			"To add balance, push a little with the fingers and the feet leave the wall. (src: https://youtu.be/J2rKB3QHP3Y?t=147)",
+			"Twinkle toes: measure where your pointed toe reaches at the knee with knees together; the hands go about there. Kick up and tap the wall with just one foot, body in the line, then come down. 3 sets of 5. (src: https://youtu.be/5MWhU6OxXG0?t=47)",
+			"Calibrate: a thud means you kicked too hard; short means you don't get over. 'Dot with a Sharpie on your big toe'. (src: https://youtu.be/5MWhU6OxXG0?t=153)",
+			"Heel pulls (Antranik): kick up to back-to-wall, squeeze the glutes, push through the shoulders, point the toes (full-body tension). Grip the floor with the fingers and the feet come off the wall; release and they return. (src: https://youtu.be/q6Xcsw0O23I?t=40)",
+			"Hand distance matters: too far and the feet can't come off, too close and you always come down. (src: https://youtu.be/q6Xcsw0O23I?t=142)",
+			"Goal: 10 reps without the feet coming down; if they come down add 2 more reps (12). (src: https://youtu.be/q6Xcsw0O23I?t=224)"
+		],
+		"cues": [
+			"Squeeze glutes, push through shoulders, point toes.",
+			"Arrive with one foot, don't flop (Kyle Weiger).",
+			"Feet light on the wall; no pushing off with the feet or head. (src: https://youtu.be/7HPMhZgsYE0?t=0)"
+		],
+		"mistakes": [
+			"Overkicking and flopping into the wall (trains where not to stop). (src: https://youtu.be/5MWhU6OxXG0?t=25)",
+			"Pushing with the head or shoulders against the wall. (src: https://youtu.be/7HPMhZgsYE0?t=61)",
+			"Written warning (Antranik): back-to-wall kicking as a beginner can build a banana; Kyle Weiger and Handstand Factory use both chest-to-wall and back-to-wall (https://kyleweiger.com/chest-to-wall-vs-back-to-wall-handstand/). Sources differ; use back-to-wall for entry and fingers, chest-to-wall for the line."
+		],
+		"dose": "Twinkle toes: 3 x 5 entries with rest (Kyle). Heel pulls: 10 reps without coming down (+2 for each miss) (Antranik). Back-to-wall still holds: up to ~1 min as a comfort marker (Yuri).",
+		"advanceTest": "10 clean heel pulls without feet landing; soft one-foot taps consistently.",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "Back-to-Wall Handstands (How to Build Comfort, Awareness & Balance)",
+				"url": "https://www.youtube.com/watch?v=J2rKB3QHP3Y",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Handstand Wall Drill - Twinkle Toes Version 1",
+				"url": "https://www.youtube.com/watch?v=5MWhU6OxXG0",
+				"channel": "Kyle Weiger Handstand Coach"
+			},
+			{
+				"title": "The Best Handstand Drill To Get OFF The Wall! (Heel Pulls with Antranik)",
+				"url": "https://www.youtube.com/watch?v=q6Xcsw0O23I",
+				"channel": "Antranik Kizirian"
+			},
+			{
+				"title": "Layers of Balance Using the Wall (Hand, Hip & Shoulder Control)",
+				"url": "https://www.youtube.com/watch?v=7HPMhZgsYE0",
+				"channel": "Yuri Marmerstein"
+			}
+		],
+		"writtenSources": [
+			"https://kyleweiger.com/chest-to-wall-vs-back-to-wall-handstand/",
+			"https://gmb.io/freestanding-handstand/"
+		]
+	},
+	{
+		"id": "bail",
+		"title": "Bail: cartwheel / pirouette exit",
+		"phase": "2 - finger balance and exit (learn before freestanding)",
+		"okNow": true,
+		"purpose": "Know how to come down safely, so falling is not scary. Required before real freestanding attempts.",
+		"setup": "Space to the side of the wall; start the quarter-turn drill a little away from the wall.",
+		"steps": [
+			"Prerequisite: a cartwheel. Practice a slow, controlled one that you can pause in. (src: https://youtu.be/fj6lKSg5bSM?t=150)",
+			"From a chest-to-wall handstand fall away from the wall, gaze on the floor; one hand steps across and the same leg kicks down. You move perpendicular to the wall. (src: https://youtu.be/P_h4rUJnJTY?t=4)",
+			"Kyle Weiger's drill: crawl in (not chest to wall, give yourself space), drop one leg out and bring it back, then drop the leg and open the hip so the weight carries you down and out. If you drop the leg without opening the hip you just cartwheel. (src: https://youtu.be/HDYG8cb3kqQ?t=4)",
+			"Two sets of five, each time crawling back up into supported handstand. Further from the wall = more space. (src: https://youtu.be/HDYG8cb3kqQ?t=88)",
+			"GMB: start with the hands staggered in a cartwheel, gradually work up to hands in line. Perfect cartwheel not required: keep the arms straight and protect yourself from crashing. (src: https://youtu.be/BBbQ1FUpewk?t=193)"
+		],
+		"cues": [
+			"Gaze at the floor as you exit.",
+			"Let gravity take you: drop the leg, open the hip.",
+			"Straight arms."
+		],
+		"mistakes": [
+			"Skipping bail practice because it feels fine until it doesn't.",
+			"Starting too close to the wall."
+		],
+		"dose": "Kyle Weiger: 2 sets of 5, then rest. Practice both sides.",
+		"advanceTest": "Exit to the feet from a held position on both sides without thinking.",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "How to Bail a Handstand",
+				"url": "https://www.youtube.com/watch?v=P_h4rUJnJTY",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "How To Fall Out Of A Handstand Safely",
+				"url": "https://www.youtube.com/watch?v=HDYG8cb3kqQ",
+				"channel": "Kyle Weiger Handstand Coach"
+			},
+			{
+				"title": "Handstand Warm-Up Routine: Prepare Your Wrists & Shoulders (Part 4 of 8)",
+				"url": "https://www.youtube.com/watch?v=BBbQ1FUpewk",
+				"channel": "GMB Fitness (Praxis)"
+			},
+			{
+				"title": "3 Ways to get into a Chest-To-Wall Handstand",
+				"url": "https://www.youtube.com/watch?v=fj6lKSg5bSM",
+				"channel": "Yuri Marmerstein"
+			}
+		],
+		"writtenSources": [
+			"https://gmb.io/freestanding-handstand/"
+		]
+	},
+	{
+		"id": "wall-calibrated-kickup",
+		"title": "Wall-calibrated kick-up (kick precision)",
+		"phase": "3 - freestanding hold (kick calibration)",
+		"okNow": true,
+		"purpose": "Calibrate how much kick it takes to reach the handstand line without crashing. Matt already kicks up; this is a precision check. Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"setup": "Hands on the floor within ~3 inches of the wall, shoulder width, slight outward turn, shoulders over hands, bare feet.",
+		"steps": [
+			"Hands about 3 inches from the wall. Version 1: kick gradually higher with a bent leg; head does not go to the wall, no collapsing from the shoulders. Switch legs. Goal: find how much momentum gets the hips up. (src: https://youtu.be/KcAYiH1qtgM?t=210)",
+			"Version 2 (Yuri's preference): straight leg; figure out exactly how much momentum puts the feet at the wall. You do not need to be super precise yet. (src: https://youtu.be/KcAYiH1qtgM?t=255)",
+			"Set-up (Paul Twyman): hands shoulder width, fingers turned out slightly, shoulders on top of the hands, look at a point between thumb and index finger. Don't look back toward the wall (it catapults the feet). (src: https://youtu.be/FlGGhw0N6yY?t=21)",
+			"Progress: touch the wall with one leg, reach higher, then kiss the wall with both heels, then the same kick without touching, then freestanding. (src: https://youtu.be/FlGGhw0N6yY?t=102)",
+			"Start already with the hands on the floor and weight in the hands, no step back to step forward. (src: https://youtu.be/nTHXXpnRCTY?t=84)",
+			"Kick gently, like rolling a ball to a spot; coast to the red light without the brake. You don't need to balance each one. (src: https://youtu.be/nTHXXpnRCTY?t=104)",
+			"Marksmanship: ten identical kicks in a row; too short you fall back (kick more), too hard you fall over (kick less). (src: https://youtu.be/nTHXXpnRCTY?t=212)",
+			"Twinkle toes: tap the wall with just one foot to learn where to stop. (src: https://youtu.be/5MWhU6OxXG0?t=47)"
+		],
+		"cues": [
+			"Gentle: GMB: if the wall were glass and you would shatter it with your heel, you are kicking up too hard (gmb.io/freestanding-handstand).",
+			"Same hands, same shoulders, same eye target every rep (Paul Twyman)."
+		],
+		"mistakes": [
+			"Too much power.",
+			"Bending the elbows or collapsing the shoulders (Yuri: arms are pillars).",
+			"Looking backward toward the wall."
+		],
+		"dose": "Paul Twyman: 5-10 unbroken reps at your level; if 10 is easy, go harder. Yuri: 10 or 20 in a row similar. Kyle: 3 x 5.",
+		"advanceTest": "10 consistent, soft kicks that end in the same place (Yuri/Paul).",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "9 Methods of Handstand Kickup",
+				"url": "https://www.youtube.com/watch?v=KcAYiH1qtgM",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Some thoughts on Training the Kick-up to Handstand",
+				"url": "https://www.youtube.com/watch?v=nTHXXpnRCTY",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "How to Handstand! Learn The Kick Up",
+				"url": "https://www.youtube.com/watch?v=FlGGhw0N6yY",
+				"channel": "Paul Twyman"
+			},
+			{
+				"title": "Handstand Wall Drill - Twinkle Toes Version 1",
+				"url": "https://www.youtube.com/watch?v=5MWhU6OxXG0",
+				"channel": "Kyle Weiger Handstand Coach"
+			}
+		],
+		"writtenSources": [
+			"https://www.yuri-mar.com/blog/2024/7/17/9-methods-for-training-the-kickup-to-handstand",
+			"https://gmb.io/freestanding-handstand/"
+		]
+	},
+	{
+		"id": "floating-scissor-kick",
+		"title": "Floating scissor kicks (hands on the floor, then mark the handstand)",
+		"phase": "3 - freestanding hold (kick calibration)",
+		"okNow": true,
+		"purpose": "Get the feel of the float over the hands and the kick height needed for a freestanding hold, without trying to balance yet.",
+		"setup": "Hard flat floor, clear space, bail drilled. Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"steps": [
+			"Ascending continuous scissor kicks: hands down with weight in the hands. Kick and switch legs low first, many in a row for rhythm, then gradually higher until you feel the float. (src: https://youtu.be/KcAYiH1qtgM?t=314)",
+			"Floating continuous scissor kicks: same alternating kick, shoulders pushing, get to the position where you float. Too low = not enough, too far = lose control and bail. Be consistent without overthinking. (src: https://youtu.be/KcAYiH1qtgM?t=377)",
+			"Floating handstand mark: bring the legs together at the top for a second ('if there was a photographer, snap the photo'). Not trying to balance, just a precise kick. (src: https://youtu.be/KcAYiH1qtgM?t=467)",
+			"Floating continuous balance: add finger corrections and try to hold a couple of seconds, then come down; treat it as a kicking or balancing exercise. (src: https://youtu.be/KcAYiH1qtgM?t=528)",
+			"Alternate legs when practicing scissor kicks so you don't build a coordination gap. (src: https://youtu.be/nzw6Ysk0tME?t=186)"
+		],
+		"cues": [
+			"Hit the handstand without balancing it; separate the two skills.",
+			"Shoulders push, elbows straight."
+		],
+		"mistakes": [
+			"Bending the elbows and collapsing the shoulders.",
+			"Too much momentum (this is not a tumbling skill).",
+			"Always kicking the same leg."
+		],
+		"dose": "'Do a lot in a row' (Yuri). Plan dose (not in the video): sets of 8-12 kicks, 3 sets, 3x/week.",
+		"advanceTest": "Hit the float and the marked position repeatedly without a crash or a bail.",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "9 Methods of Handstand Kickup",
+				"url": "https://www.youtube.com/watch?v=KcAYiH1qtgM",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Some thoughts on Training the Kick-up to Handstand",
+				"url": "https://www.youtube.com/watch?v=nTHXXpnRCTY",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "The Freestanding Handstand (Calibration, Balance & Confidence)",
+				"url": "https://www.youtube.com/watch?v=nzw6Ysk0tME",
+				"channel": "Yuri Marmerstein"
+			}
+		],
+		"writtenSources": [
+			"https://www.yuri-mar.com/blog/2024/7/17/9-methods-for-training-the-kickup-to-handstand"
+		]
+	},
+	{
+		"id": "split-leg-kickup-standing",
+		"title": "Split-leg kick-up from standing (single reps, then balance)",
+		"phase": "4 - go into a handstand from standing",
+		"okNow": true,
+		"purpose": "Matt's goal: go into a handstand from standing. Kick-up before press because it is the easiest, lowest-skill entry and you need a reliable entry to practice the hold. He already kicks up; this adds precision and 'first try' consistency.",
+		"setup": "Open floor, bail drilled, hold and kick calibration done. Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"steps": [
+			"Start already with the weight on the hands (Yuri's way): one leg kicks, come down. Shoulders stay on the hands; go a little higher each rep until you get the moments of legs together. Intention is only to hit the position, not balance. (src: https://youtu.be/awZ1uTYjQgI?t=415)",
+			"Single rep with a mark: from standing, arms vertical as you reach; controlled, smooth, no jumping or rushing; hit the handstand for a second. Rest and reset between reps. Work both sides. (src: https://youtu.be/KcAYiH1qtgM?t=592)",
+			"Single rep with balance: one try only; hold a couple of seconds; rest, then think about why it succeeded or failed. Beginner timer: one kick to handstand every 30 seconds. (src: https://youtu.be/KcAYiH1qtgM?t=698)",
+			"Combinations: hit two or three in a row; five-entry challenge (right kick, left kick, tuck, straddle, pike) to test confidence. (src: https://youtu.be/KcAYiH1qtgM?t=905)",
+			"Final combine (Yuri): the kick you can do 10 out of 10; add the same finger grip and correction; about two breaths of preparation, then go; don't rush and don't over-think. (src: https://youtu.be/nzw6Ysk0tME?t=0)",
+			"Once in, stay up: keep the push, find the lock-out, do minimal work, minimal movement, maximal awareness. (src: https://youtu.be/nzw6Ysk0tME?t=103)"
+		],
+		"cues": [
+			"No sudden moves: controlled momentum, not gas and brake (Yuri).",
+			"Elbows straight; shoulders stacked over hands.",
+			"Don't bend the elbows to get up."
+		],
+		"mistakes": [
+			"Too much momentum / rushing.",
+			"Bending the elbows or collapsing the shoulders.",
+			"Needing several tries to get up (means more entry work, per Yuri)."
+		],
+		"dose": "Single reps with rest; timer every 30 s as a beginner; 10 tries should hit 10. Alternate legs when scissor kicking.",
+		"advanceTest": "Hit the handstand from standing ~10 of 10, then hold without walking.",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "9 Methods of Handstand Kickup",
+				"url": "https://www.youtube.com/watch?v=KcAYiH1qtgM",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Putting Handstand Balance Together (Hands, Shoulders & Precision Drills)",
+				"url": "https://www.youtube.com/watch?v=awZ1uTYjQgI",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "The Freestanding Handstand (Calibration, Balance & Confidence)",
+				"url": "https://www.youtube.com/watch?v=nzw6Ysk0tME",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "How to Handstand! Learn The Kick Up",
+				"url": "https://www.youtube.com/watch?v=FlGGhw0N6yY",
+				"channel": "Paul Twyman"
+			}
+		],
+		"writtenSources": [
+			"https://www.yuri-mar.com/blog/2024/7/17/9-methods-for-training-the-kickup-to-handstand",
+			"https://gmb.io/freestanding-handstand/"
+		]
+	},
+	{
+		"id": "shape-changes",
+		"title": "Shape changes in the handstand: straight-straddle-straight, tuck",
+		"phase": "5 - move the legs through shapes",
+		"okNow": true,
+		"purpose": "Matt's goal 3, later: move the legs through different shapes in the handstand. Skill gating: this assumes a freestanding hold already exists; Matt does not hold one in place yet, so this is later on skill grounds.",
+		"setup": "Freestanding or wall-assisted handstand you can already hold for several seconds; bail drilled. Matt reports he can already kick up and is doing back-to-wall handstands, so his starting point is the chest-to-wall line (phase 1) and the finger-balance drills (phase 2). The kick-up guides below are kept for calibration, not as a starting gate.",
+		"steps": [
+			"Basic shapes (Yuri): straight, open straddle (legs in line with the body), close straddle (legs slightly piked), tuck, frog, split. (src: https://youtu.be/tdGv7-INooU?t=0)",
+			"Run a simple sequence: tuck, straddle, straight; straddle, tuck, straight. (src: https://youtu.be/tdGv7-INooU?t=84)",
+			"The arms and shoulders must not change: if someone could not see your legs, they should see no change in shoulder stack or balance correction. (src: https://youtu.be/tdGv7-INooU?t=105)",
+			"Handstand Factory: start with simple foot-position changes, then straight to straddle (an accessible shape that lowers the center of gravity), then tuck (exposes underbalance, builds upper-back and finger strength). (src: https://handstandfactory.com/articles/build-handstand-endurance/)",
+			"Handstand Factory: shapes keep your attention on the shape and out of the way of the fingers. (src: https://handstandfactory.com/articles/build-handstand-endurance/)"
+		],
+		"cues": [
+			"Shoulders still.",
+			"Fingers do the balance.",
+			"Open vs close straddle: hips counterbalance when the legs move forward, shoulders keep the same position (Yuri)."
+		],
+		"mistakes": [
+			"Moving the shoulders with the legs.",
+			"Banana arch in the shape."
+		],
+		"dose": "Plan dose (not in the video): 8-12 controlled changes or short holds in each shape, 3x/week. No dose given in the Yuri clip.",
+		"advanceTest": "Clean straight-straddle-straight and a controlled tuck without coming down, shoulders unchanged.",
+		"safety": "Stop for the day if your back tightens up.",
+		"videos": [
+			{
+				"title": "Handstand Leg Movements 101: Open vs Close Straddle, Tuck & Frog (Keep Shoulders Still)",
+				"url": "https://www.youtube.com/watch?v=tdGv7-INooU",
+				"channel": "Yuri Marmerstein"
+			},
+			{
+				"title": "Putting Handstand Balance Together (Hands, Shoulders & Precision Drills)",
+				"url": "https://www.youtube.com/watch?v=awZ1uTYjQgI",
+				"channel": "Yuri Marmerstein"
+			}
+		],
+		"writtenSources": [
+			"https://handstandfactory.com/articles/build-handstand-endurance/"
+		]
+	},
+	{
+		"id": "press-prep-compression",
+		"title": "Press prep: compression (seated pike leg lifts)",
+		"phase": "6 - LATER (press), not now on skill grounds",
+		"okNow": false,
+		"purpose": "Compression strength for the press: hip flexors and abs lifting straight legs. Later: a press needs a freestanding hold and shapes first (Handstand Factory press benchmarks: 30 s freestanding handstand, straight/tuck/straddle shapes, entering via tuck or straddle).",
+		"setup": "Seated on the floor, legs straight, hands on the floor. A yoga block is on Matt's list, but neither block clip I found has any speech (silent), so no block-specific steps are given. Antranik's version uses the hands placed next to the knees as a reference.",
+		"steps": [
+			"Seated in a pike with a hinge at the hips; hands next to the knees (behind the knees is easier, in front is harder). (src: https://youtu.be/yQXnOuQqKYc?t=33)",
+			"Butt on the floor; raise the legs as high as you can; hold ~10 s. Stretch the hamstrings between sets. (src: https://youtu.be/yQXnOuQqKYc?t=54)",
+			"Pulse variation: in the top 10% of range, pulse up 10 times. Lock the knees, point the toes. (src: https://youtu.be/yQXnOuQqKYc?t=116)",
+			"Hard variation: crawl the fingers forward until you can't keep the feet off the ground, then hold. (src: https://youtu.be/yQXnOuQqKYc?t=197)",
+			"Easier start: one leg at a time, quads flexed, toes pointed; lean back if the hip flexors are weak and lean further forward as you get stronger; progress to both legs. Reps plus a hold on the last rep. (src: https://youtu.be/WR3C2cliSaA?t=0)",
+			"GMB seated leg raise: hug the other leg so you don't lean back, toes pointed, chest up, shoulders back and down, lift the leg with control. 10 s to start, working up to 30-45 s; superset with a shoulder bridge. Cramping hip flexors is common. (src: https://youtu.be/ZvKtAEf3XZo?t=85)",
+			"Hands press the floor (twist toward the pinkies so the elbow pit faces forward), chest up, don't lean back (isometric version uses a plate on the shins, not needed for Matt). (src: https://youtu.be/hEo814VH208?t=62)",
+			"Yuri's order of operations for the press itself: shoulders, upper back, mid/low back, hips, legs. Not for now. (src: https://www.yuri-mar.com/blog/2014/2/16/order-of-operations-in-press-handstand)"
+		],
+		"cues": [
+			"Toes pointed, knees locked, chest up.",
+			"Don't lean back (that is cheating)."
+		],
+		"mistakes": [
+			"Leaning backward to get the legs up.",
+			"Rushing the press before the freestanding hold exists."
+		],
+		"dose": "Antranik: 3 sets, ~10 s hold, 10 pulses, fingers-forward hold. Movement Collective: potentially 10 reps each leg plus a 10 s hold. GMB: 30-45 s holds, working to 3-5 sets (10 s to start). None of this is prescribed for Matt yet.",
+		"advanceTest": "Prerequisite for later: 30 s freestanding handstand, shapes, entry via tuck/straddle (Handstand Factory press benchmarks) before starting a press program.",
+		"safety": "Stop for the day if your back tightens up. This loads the trunk and hip flexors; it stays on the 'later' list.",
+		"videos": [
+			{
+				"title": "How to Improve Active Pike Compression with Antranik",
+				"url": "https://www.youtube.com/watch?v=yQXnOuQqKYc",
+				"channel": "Antranik Kizirian"
+			},
+			{
+				"title": "Pike compression lifts - strengthen hip flexors",
+				"url": "https://www.youtube.com/watch?v=WR3C2cliSaA",
+				"channel": "The Movement Collective"
+			},
+			{
+				"title": "Core Compression Drills to Fix Your Ugly L-Sit",
+				"url": "https://www.youtube.com/watch?v=ZvKtAEf3XZo",
+				"channel": "GMB Fitness (Praxis)"
+			},
+			{
+				"title": "Core Compression, Seated Pike Leg Lifts, Isometrics & Lift Offs",
+				"url": "https://www.youtube.com/watch?v=hEo814VH208",
+				"channel": "The Sustainable Training Method"
+			}
+		],
+		"writtenSources": [
+			"https://handstandfactory.com/press/",
+			"https://www.yuri-mar.com/blog/2014/2/16/order-of-operations-in-press-handstand"
+		]
+	}
+]
