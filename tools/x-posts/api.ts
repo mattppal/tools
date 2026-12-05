@@ -56,12 +56,12 @@ function limitParam(url: URL, fallback: number, max: number): number {
 	return Number(raw);
 }
 
-export function xPostsApi({ fetcher = (input, init) => fetch(input, init) }: { fetcher?: Fetch } = {}): ToolApi {
+export function xPostsApi({ fetcher = (input, init) => fetch(input, init), clock = () => new Date() }: { fetcher?: Fetch; clock?: () => Date } = {}): ToolApi {
 	return async (request, context) => {
 		const { path, db, caller } = context;
 		const url = new URL(request.url);
 		const route = `${request.method} ${path}`;
-		const now = new Date();
+		const now = clock();
 		try {
 			if (caller.kind === "bot") return Response.json({ error: `Forbidden: bot ${caller.bot} may not call ${route} on x-posts` }, { status: 403, headers: NO_STORE });
 			if (caller.kind !== "owner" && caller.kind !== "local") return Response.json({ error: "Forbidden" }, { status: 403, headers: NO_STORE });

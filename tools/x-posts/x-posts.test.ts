@@ -60,7 +60,7 @@ async function sendAs(path: string, fetcher: (input: string, init?: RequestInit)
 	const url = `https://tools.test/api/tools/x-posts${path}`;
 	const headers: Record<string, string> = { "content-type": "application/json" };
 	if (cookie !== undefined) headers["cookie"] = cookie;
-	return await xPostsApi({ fetcher })(new Request(url, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) }), {
+	return await xPostsApi({ fetcher, clock: () => NOW })(new Request(url, { method, headers, body: body === undefined ? undefined : JSON.stringify(body) }), {
 		env: X_ENV,
 		ctx: { waitUntil() {} } as never,
 		path: new URL(url).pathname.replace("/api/tools/x-posts", ""),
@@ -144,12 +144,12 @@ test("the callback checks the state, sends the verifier, and stores only sealed 
 test("an expiring token is refreshed and the rotated refresh token is saved first", async () => {
 	await seedMention("2200000000000000001");
 	await connectAs();
-	await pg.query("update x_posts.account set expires_at = $1", [new Date(Date.now() + 60_000)]);
+	await pg.query("update x_posts.account set expires_at = $1", [new Date(NOW.getTime() + 60_000)]);
 	const x = fakeOAuthX([tokenAnswer("access-2", "refresh-2"), () => Response.json({ data: { id: "1990000000000000002" } }, { status: 201 })]);
 	expect((await sendAs("/mentions/reply", x.fetcher, { method: "POST", body: { id: "2200000000000000001", text: "hi" } })).status).toBe(200);
 	expect(x.calls[0]?.body).toBe("grant_type=refresh_token&refresh_token=refresh-1");
 	expect(x.calls[1]?.authorization).toBe("Bearer access-2");
-	await pg.query("update x_posts.account set expires_at = $1", [new Date(Date.now() + 60_000)]);
+	await pg.query("update x_posts.account set expires_at = $1", [new Date(NOW.getTime() + 60_000)]);
 	const again = fakeOAuthX([tokenAnswer("access-3", "refresh-3"), () => Response.json({ data: { id: "1990000000000000003" } }, { status: 201 })]);
 	await sendAs("/mentions/reply", again.fetcher, { method: "POST", body: { id: "2200000000000000001", text: "hi again" } });
 	expect(again.calls[0]?.body).toBe("grant_type=refresh_token&refresh_token=refresh-2");
@@ -158,7 +158,7 @@ test("an expiring token is refreshed and the rotated refresh token is saved firs
 test("a refused refresh asks Matt to connect again and stops further sends", async () => {
 	await seedMention("2200000000000000001");
 	await connectAs();
-	await pg.query("update x_posts.account set expires_at = $1", [new Date(Date.now() - 1000)]);
+	await pg.query("update x_posts.account set expires_at = $1", [new Date(NOW.getTime() - 1000)]);
 	const x = fakeOAuthX([() => Response.json({ error: "invalid_request", error_description: "Value passed for the token was invalid." }, { status: 400 })]);
 	const response = await sendAs("/mentions/reply", x.fetcher, { method: "POST", body: { id: "2200000000000000001", text: "hi" } });
 	expect(response.status).toBe(409);
@@ -467,7 +467,7 @@ test("a mention that replies to nothing, a deleted parent, and a spent budget co
 	expect(await (await sendAs("/mentions/context?id=2200000000000000002", gone.fetcher)).json()).toEqual({ kind: "reply", post: null });
 	expect(await (await sendAs("/mentions/context?id=2200000000000000002", fakeOAuthX([]).fetcher)).json()).toEqual({ kind: "reply", post: null });
 	expect((await list()).sync.spentMills).toBe(0);
-	await pg.query("update x_posts.mention_sync set month = $1, spent_mills = 19990", [new Date().toISOString().slice(0, 7)]);
+	await pg.query("update x_posts.mention_sync set month = $1, spent_mills = 19990", [NOW.toISOString().slice(0, 7)]);
 	expect(await (await sendAs("/mentions/context?id=2200000000000000003", fakeOAuthX([]).fetcher)).json()).toEqual({ kind: "paused", post: null });
 	expect((await sendAs("/mentions/context?id=2200000000000000099", fakeOAuthX([]).fetcher)).status).toBe(404);
 	expect((await sendAs("/mentions/context?id=abc", fakeOAuthX([]).fetcher)).status).toBe(400);
