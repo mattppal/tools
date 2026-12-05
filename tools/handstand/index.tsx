@@ -3,7 +3,8 @@ import { IconButton } from "../../src/kit/button.tsx";
 import { Link, navigate, useToolPath } from "../../src/router.tsx";
 import { Icon } from "../../src/shell/icons.tsx";
 import { ToolLayout } from "../../src/shell/tool-layout.tsx";
-import { byPhase, embedUrl, GUIDES, type Guide, ORDERED, parseLine, PHASE_TITLES, phaseNote, phaseNumber, type Video } from "./guides.ts";
+import { byPhase, embedUrl, GUIDES, type Guide, ORDERED, parseLine, PHASE_TITLES, phaseNote, phaseNumber, type Source, sourceOf, type Step, type Video } from "./guides.ts";
+import { stepImage } from "./images.ts";
 import styles from "./handstand.module.css";
 
 const BASE = "/handstand";
@@ -40,25 +41,20 @@ function GuideList() {
 	);
 }
 
-function Cited({ line, videos }: { line: string; videos: Video[] }) {
-	const { text, source } = parseLine(line, videos);
+function SourceLink({ source }: { source: Source | null }) {
+	if (source === null) return null;
 	return (
 		<>
-			{text}
-			{source === null ? null : (
-				<>
-					{" "}
-					<a
-						href={source.url}
-						target="_blank"
-						rel="noreferrer"
-						className={styles.source}
-						aria-label={source.videoTitle === null ? source.label : `${source.videoTitle} at ${source.label}`}
-					>
-						{source.label}
-					</a>
-				</>
-			)}
+			{" "}
+			<a
+				href={source.url}
+				target="_blank"
+				rel="noreferrer"
+				className={styles.source}
+				aria-label={source.videoTitle === null ? source.label : `${source.videoTitle} at ${source.label}`}
+			>
+				{source.label}
+			</a>
 		</>
 	);
 }
@@ -72,16 +68,42 @@ function Block({ title, children }: { title: string; children: ReactNode }) {
 	);
 }
 
-function Items({ lines, videos, ordered = false }: { lines: string[]; videos: Video[]; ordered?: boolean }) {
-	const List = ordered ? "ol" : "ul";
+function Bullets({ lines, videos }: { lines: string[]; videos: Video[] }) {
 	return (
-		<List className={ordered ? styles.steps : styles.bullets}>
-			{lines.map((line) => (
-				<li key={line}>
-					<Cited line={line} videos={videos} />
-				</li>
-			))}
-		</List>
+		<ul className={styles.bullets}>
+			{lines.map((line) => {
+				const { text, source } = parseLine(line, videos);
+				return (
+					<li key={line}>
+						{text}
+						<SourceLink source={source} />
+					</li>
+				);
+			})}
+		</ul>
+	);
+}
+
+function Steps({ steps, videos }: { steps: Step[]; videos: Video[] }) {
+	const images = steps.map((step) => stepImage(step.image));
+	return (
+		<ol className={styles.steps} data-images={images.some((image) => image !== null) || undefined}>
+			{steps.map((step, index) => {
+				const image = images[index] ?? null;
+				return (
+					<li key={`${index}-${step.text}`} className={styles.step}>
+						{image === null ? null : <img className={styles.stepImage} src={image} alt={step.alt ?? ""} width={1280} height={720} loading="lazy" decoding="async" />}
+						<p className={styles.stepText}>
+							<span className={styles.stepNumber}>{index + 1}</span>
+							<span>
+								{step.text}
+								<SourceLink source={step.source === null ? null : sourceOf(step.source, videos)} />
+							</span>
+						</p>
+					</li>
+				);
+			})}
+		</ol>
 	);
 }
 
@@ -137,16 +159,16 @@ function GuideView({ guide }: { guide: Guide }) {
 				<p className={styles.text}>{guide.setup}</p>
 			</Block>
 			<Block title="Steps">
-				<Items lines={guide.steps} videos={guide.videos} ordered />
+				<Steps steps={guide.steps} videos={guide.videos} />
 			</Block>
 			{guide.cues.length === 0 ? null : (
 				<Block title="Cues">
-					<Items lines={guide.cues} videos={guide.videos} />
+					<Bullets lines={guide.cues} videos={guide.videos} />
 				</Block>
 			)}
 			{guide.mistakes.length === 0 ? null : (
 				<Block title="Mistakes">
-					<Items lines={guide.mistakes} videos={guide.videos} />
+					<Bullets lines={guide.mistakes} videos={guide.videos} />
 				</Block>
 			)}
 			<Block title="Dose">

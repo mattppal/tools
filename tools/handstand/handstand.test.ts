@@ -1,4 +1,6 @@
 import { describe, expect, test } from "bun:test";
+import { existsSync, readdirSync } from "node:fs";
+import { join } from "node:path";
 import raw from "./guides.json";
 import { byPhase, embedUrl, GUIDES, ORDERED, PHASE_TITLES, parseLine, phaseNote } from "./guides.ts";
 
@@ -46,5 +48,15 @@ describe("handstand guides", () => {
 		expect(notes["wrist-prep"]).toBe("Every session");
 		expect(notes["press-prep-compression"]).toBeNull();
 		expect(notes["wall-walk"]).toBeNull();
+	});
+
+	test("gives every step its text and source apart, and every image a file and alt text", () => {
+		const steps = GUIDES.flatMap((guide) => guide.steps);
+		expect(steps.every((step) => step.text.length > 0 && !step.text.includes("(src:"))).toBe(true);
+		const imaged = steps.filter((step) => step.image !== null);
+		expect(imaged.every((step) => (step.alt ?? "").trim().length > 0 && existsSync(join(import.meta.dir, "steps", step.image ?? "")))).toBe(true);
+		const dir = join(import.meta.dir, "steps");
+		const files = existsSync(dir) ? readdirSync(dir, { recursive: true }).map(String).filter((file) => file.endsWith(".webp")) : [];
+		expect(files.sort()).toEqual(imaged.map((step) => step.image ?? "").sort());
 	});
 });

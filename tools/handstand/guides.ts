@@ -2,6 +2,8 @@ import data from "./guides.json";
 
 export type Video = { title: string; url: string; channel: string };
 
+export type Step = { text: string; source: string | null; image: string | null; alt: string | null };
+
 export type Guide = {
 	id: string;
 	title: string;
@@ -9,7 +11,7 @@ export type Guide = {
 	okNow: boolean;
 	purpose: string;
 	setup: string;
-	steps: string[];
+	steps: Step[];
 	cues: string[];
 	mistakes: string[];
 	dose: string;

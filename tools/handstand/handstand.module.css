@@ -214,8 +214,7 @@
 	color: var(--text-3);
 }
 
-.bullets,
-.steps {
+.bullets {
 	display: flex;
 	flex-direction: column;
 	gap: var(--space-2);
@@ -226,13 +225,64 @@
 	text-wrap: pretty;
 }
 
-.steps li::marker {
+.bullets li::marker {
+	color: var(--text-3);
+}
+
+.steps {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	list-style: none;
+	container-type: inline-size;
+}
+
+.steps[data-images] {
+	gap: var(--space-5);
+}
+
+.step {
+	display: grid;
+	gap: var(--space-2);
+}
+
+.stepImage {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	object-fit: contain;
+	border-radius: var(--radius-md);
+	background: var(--sunken-bg);
+}
+
+.stepText {
+	display: flex;
+	gap: var(--space-2);
+	margin: 0;
+	font-size: var(--text-sm);
+	line-height: 1.6;
+	color: var(--text-2);
+	text-wrap: pretty;
+}
+
+.stepNumber {
+	flex: none;
+	min-width: 2ch;
 	color: var(--text-3);
 	font-variant-numeric: tabular-nums;
 }
 
-.bullets li::marker {
-	color: var(--text-3);
+@container (min-width: 560px) {
+	.steps[data-images] .step {
+		grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+		align-items: start;
+		gap: var(--space-4);
+	}
+
+	.steps[data-images] .stepText {
+		grid-column: 2;
+	}
 }
 
 .source {
