@@ -38,6 +38,41 @@ test("Eight Sleep beats the watch, and both beat Withings, on the same night", (
 const WATCH = "Matt’s Apple Watch";
 const picked = (segments: Segment[]) => buildNights(segments, [], []).map(({ date, source, asleepS, alsoFrom }) => ({ date, source, asleepS, alsoFrom }));
 
+test("Google Health beats Eight Sleep, the watch and Withings on the same night, even when it slept less", () => {
+	const nights = buildNights(
+		[
+			segment("Google Health", "core", "2026-12-21T06:00:00Z", "2026-12-21T12:00:00Z"),
+			segment("Eight Sleep", "core", "2026-12-21T05:30:00Z", "2026-12-21T13:30:00Z"),
+			segment(WATCH, "core", "2026-12-21T05:00:00Z", "2026-12-21T14:00:00Z"),
+		],
+		[],
+		[withingsNight("2026-12-21T05:00:00Z", "2026-12-21T14:00:00Z")],
+	);
+	expect(nights.map(({ date, source, asleepS, alsoFrom }) => ({ date, source, asleepS, alsoFrom }))).toEqual([
+		{ date: "2026-12-21", source: "Google Health", asleepS: 6 * 3600, alsoFrom: ["Eight Sleep", WATCH, "Withings"] },
+	]);
+});
+
+test("Google Health wins on a night the watch would have taken from a partial Eight Sleep night", () => {
+	expect(
+		picked([
+			segment(WATCH, "core", "2026-12-11T06:30:00Z", "2026-12-11T14:10:00Z"),
+			segment("Eight Sleep", "core", "2026-12-11T08:18:00Z", "2026-12-11T14:11:00Z"),
+			segment("Google Health", "core", "2026-12-11T06:31:00Z", "2026-12-11T14:10:00Z"),
+		]),
+	).toEqual([{ date: "2026-12-11", source: "Google Health", asleepS: 27_540, alsoFrom: ["Eight Sleep", WATCH] }]);
+});
+
+test("when two Google Health sleeps share a wake date, the one with the most time asleep wins", () => {
+	expect(
+		picked([
+			segment("Google Health", "core", "2026-12-14T21:00:00Z", "2026-12-14T21:40:00Z"),
+			segment("Google Health", "core", "2026-12-14T05:20:00Z", "2026-12-14T13:30:00Z"),
+			segment("Eight Sleep", "core", "2026-12-14T05:00:00Z", "2026-12-14T14:00:00Z"),
+		]),
+	).toEqual([{ date: "2026-12-14", source: "Google Health", asleepS: 29_400, alsoFrom: ["Eight Sleep"] }]);
+});
+
 test("a partial Eight Sleep night that starts hours after the watch fell asleep gives way to the longer watch night", () => {
 	expect(
 		picked([
@@ -126,7 +161,7 @@ test("the watch replaces a partial Eight Sleep night under the name Apple Health
 	).toEqual([{ date: "2026-11-28", source: watch, asleepS: 28_589, alsoFrom: ["Eight Sleep"] }]);
 });
 
-test("only the watch can replace a partial Eight Sleep night, not another sleep app", () => {
+test("without Google Health, only the watch can replace a partial Eight Sleep night, not another sleep app", () => {
 	expect(picked([segment("AutoSleep", "asleep", "2026-11-25T06:00:00Z", "2026-11-25T15:00:00Z"), segment("Eight Sleep", "core", "2026-11-25T09:00:00Z", "2026-11-25T13:00:00Z")])[0]?.source).toBe("Eight Sleep");
 });
 

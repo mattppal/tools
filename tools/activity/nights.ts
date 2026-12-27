@@ -64,9 +64,13 @@ const clock = (ms: number, offsetMin: number) => localIso(ms, offsetMin).slice(1
 const seconds = (ms: number) => Math.round(ms / 1000);
 const mean = (values: number[]) => (values.length === 0 ? null : values.reduce((sum, value) => sum + value, 0) / values.length);
 
+const GOOGLE_HEALTH = /google\s+health/i;
+const EIGHT_SLEEP = /eight ?sleep/i;
+
 export function sourceRank(source: string): number {
-	if (/eight ?sleep/i.test(source)) return 0;
-	return source === WITHINGS ? 2 : 1;
+	if (GOOGLE_HEALTH.test(source)) return 0;
+	if (EIGHT_SLEEP.test(source)) return 1;
+	return source === WITHINGS ? 3 : 2;
 }
 
 function partialEightSleep(eight: Candidate, watch: Candidate): boolean {
@@ -78,7 +82,7 @@ function pick(list: readonly Candidate[]): Candidate[] {
 	const ranked = list.toSorted((a, b) => sourceRank(a.source) - sourceRank(b.source) || b.asleepS - a.asleepS || a.sleepStart - b.sleepStart);
 	const [first] = ranked;
 	const watch = ranked.find((candidate) => /apple\s+watch/i.test(candidate.source));
-	if (first === undefined || watch === undefined || sourceRank(first.source) !== 0 || !partialEightSleep(first, watch)) return ranked;
+	if (first === undefined || watch === undefined || !EIGHT_SLEEP.test(first.source) || !partialEightSleep(first, watch)) return ranked;
 	return [watch, ...ranked.filter((candidate) => candidate !== watch)];
 }
 
